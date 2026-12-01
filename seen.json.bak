@@ -99,17 +99,24 @@
     5601410,
     5601434,
     5601445,
-    5601453
+    5601453,
+    5601492
   ],
-  "max_topic_id": 5601453,
+  "max_topic_id": 5601492,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
       "at": "2026-12-01T15:07:04+00:00"
+    },
+    "5601492": {
+      "title": "[ANN] AMAGI (AMG) | Zero fees | Fair launch, no premine | SHA-256 | 1 Dec 22:00",
+      "at": "2026-12-01T22:07:26+00:00"
     }
   },
   "notified_keys": [
+    "c:amagi|amg",
     "c:camo|camo",
+    "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026"
   ]
 }
