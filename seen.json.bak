@@ -103,9 +103,10 @@
     5601492,
     5601503,
     5601514,
-    5601519
+    5601519,
+    5601559
   ],
-  "max_topic_id": 5601519,
+  "max_topic_id": 5601559,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -122,6 +123,10 @@
     "5601519": {
       "title": "[ANN] Kryptos",
       "at": "2026-12-02T06:08:26+00:00"
+    },
+    "5601559": {
+      "title": "[ANN][TESTNET] Veylith v0.2.0-alpha - Pure Rust Privacy L1",
+      "at": "2026-12-02T14:08:45+00:00"
     }
   },
   "notified_keys": [
@@ -131,6 +136,7 @@
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
-    "t:kryptos"
+    "t:kryptos",
+    "t:testnet veylith v0 2 0 alpha pure rust privacy l1"
   ]
 }
