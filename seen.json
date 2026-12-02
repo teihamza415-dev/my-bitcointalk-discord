@@ -101,9 +101,10 @@
     5601445,
     5601453,
     5601492,
-    5601503
+    5601503,
+    5601514
   ],
-  "max_topic_id": 5601503,
+  "max_topic_id": 5601514,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -112,12 +113,18 @@
     "5601492": {
       "title": "[ANN] AMAGI (AMG) | Zero fees | Fair launch, no premine | SHA-256 | 1 Dec 22:00",
       "at": "2026-12-01T22:07:26+00:00"
+    },
+    "5601514": {
+      "title": "[ANN][FB] FrostBit v1.0.0 - On-Chain Spot/Perp L1 & 6-Chain FROST Vaults",
+      "at": "2026-12-02T04:52:56+00:00"
     }
   },
   "notified_keys": [
     "c:amagi|amg",
     "c:camo|camo",
+    "c:frostbit|fb",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
-    "t:camo camo private digital cash randomx cpu fair launch dec 15 2026"
+    "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
+    "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults"
   ]
 }
