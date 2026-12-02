@@ -106,9 +106,10 @@
     5601519,
     5601559,
     5601579,
-    5601582
+    5601582,
+    5601603
   ],
-  "max_topic_id": 5601582,
+  "max_topic_id": 5601603,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -137,6 +138,10 @@
     "5601582": {
       "title": "[NEB] Miners now search NASA's TESS data",
       "at": "2026-12-02T16:39:14+00:00"
+    },
+    "5601603": {
+      "title": "[ANN] BTC Native2 (BTCN2) V4.1 | SHA-256d + RandomX Tickets | Source & Wallet",
+      "at": "2026-12-02T23:24:39+00:00"
     }
   },
   "notified_keys": [
@@ -144,7 +149,9 @@
     "c:camo|camo",
     "c:frostbit|fb",
     "c:miners|neb",
+    "c:native2|btcn2",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
+    "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
