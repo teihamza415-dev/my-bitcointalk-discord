@@ -107,9 +107,10 @@
     5601559,
     5601579,
     5601582,
-    5601603
+    5601603,
+    5601614
   ],
-  "max_topic_id": 5601603,
+  "max_topic_id": 5601614,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -142,6 +143,10 @@
     "5601603": {
       "title": "[ANN] BTC Native2 (BTCN2) V4.1 | SHA-256d + RandomX Tickets | Source & Wallet",
       "at": "2026-12-02T23:24:39+00:00"
+    },
+    "5601614": {
+      "title": "SHAMECOIN new CONCEPT COIN - tester and commited welcome !!!!",
+      "at": "2026-12-03T03:10:06+00:00"
     }
   },
   "notified_keys": [
@@ -157,6 +162,7 @@
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
     "t:kryptos",
     "t:neb miners now search nasa s tess data",
+    "t:shamecoin new concept coin tester and commited welcome",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1"
   ]
 }
