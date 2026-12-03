@@ -112,9 +112,10 @@
     5601614,
     5601621,
     5601641,
-    5601648
+    5601648,
+    5601705
   ],
-  "max_topic_id": 5601648,
+  "max_topic_id": 5601705,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -163,12 +164,17 @@
     "5601648": {
       "title": "PRE-ANN] NOVARION ($NVR) | Independent Layer-1 | CPU Mining | Fair Launch",
       "at": "2026-12-03T10:55:38+00:00"
+    },
+    "5601705": {
+      "title": "[ANN][KAOS] Kaos - A Post-Quantum Electronic Cash",
+      "at": "2026-12-03T20:26:28+00:00"
     }
   },
   "notified_keys": [
     "c:amagi|amg",
     "c:camo|camo",
     "c:frostbit|fb",
+    "c:kaos|kaos",
     "c:latens|ltns",
     "c:miners|neb",
     "c:native2|btcn2",
@@ -178,6 +184,7 @@
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
+    "t:kaos kaos a post quantum electronic cash",
     "t:kryptos",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
