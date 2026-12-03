@@ -109,9 +109,10 @@
     5601582,
     5601603,
     5601613,
-    5601614
+    5601614,
+    5601621
   ],
-  "max_topic_id": 5601614,
+  "max_topic_id": 5601621,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -152,12 +153,17 @@
     "5601613": {
       "title": "My new coin SHAMECOIN and spescs, have a read thru them and connections",
       "at": "2026-12-03T05:10:05+00:00"
+    },
+    "5601621": {
+      "title": "[ANN] Latens (LTNS) | Shielded payments over I2P and Tor | Mainnet Beta",
+      "at": "2026-12-03T05:55:06+00:00"
     }
   },
   "notified_keys": [
     "c:amagi|amg",
     "c:camo|camo",
     "c:frostbit|fb",
+    "c:latens|ltns",
     "c:miners|neb",
     "c:native2|btcn2",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
@@ -166,6 +172,7 @@
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
     "t:kryptos",
+    "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
     "t:shamecoin new concept coin tester and commited welcome",
