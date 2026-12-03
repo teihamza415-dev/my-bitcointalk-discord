@@ -111,9 +111,10 @@
     5601613,
     5601614,
     5601621,
-    5601641
+    5601641,
+    5601648
   ],
-  "max_topic_id": 5601641,
+  "max_topic_id": 5601648,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -158,6 +159,10 @@
     "5601621": {
       "title": "[ANN] Latens (LTNS) | Shielded payments over I2P and Tor | Mainnet Beta",
       "at": "2026-12-03T05:55:06+00:00"
+    },
+    "5601648": {
+      "title": "PRE-ANN] NOVARION ($NVR) | Independent Layer-1 | CPU Mining | Fair Launch",
+      "at": "2026-12-03T10:55:38+00:00"
     }
   },
   "notified_keys": [
@@ -167,6 +172,7 @@
     "c:latens|ltns",
     "c:miners|neb",
     "c:native2|btcn2",
+    "c:novarion|nvr",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
@@ -176,6 +182,7 @@
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
+    "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1"
   ]
