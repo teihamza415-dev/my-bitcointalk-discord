@@ -120,9 +120,10 @@
     5601714,
     5601717,
     5601754,
-    5601777
+    5601777,
+    5601792
   ],
-  "max_topic_id": 5601777,
+  "max_topic_id": 5601792,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -191,6 +192,10 @@
     "5601754": {
       "title": "[ANN] TrapCoin (TRAP) | RandomX CPU mining | Fair launch, no premine",
       "at": "2026-12-04T14:12:42+00:00"
+    },
+    "5601792": {
+      "title": "[ANN][LBUD] Lousbud Coin | The Québec coin | KawPoW | 1% PPLNS pool | Solana bri",
+      "at": "2026-12-04T22:58:25+00:00"
     }
   },
   "notified_keys": [
@@ -199,6 +204,7 @@
     "c:frostbit|fb",
     "c:kaos|kaos",
     "c:latens|ltns",
+    "c:lousbud|lbud",
     "c:miners|neb",
     "c:native2|btcn2",
     "c:novarion|nvr",
@@ -212,6 +218,7 @@
     "t:kaos kaos a post quantum electronic cash",
     "t:kryptos",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
+    "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
