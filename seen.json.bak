@@ -116,9 +116,10 @@
     5601705,
     5601708,
     5601713,
-    5601714
+    5601714,
+    5601717
   ],
-  "max_topic_id": 5601714,
+  "max_topic_id": 5601717,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -175,6 +176,10 @@
     "5601714": {
       "title": "[PRE-ANN] TOSUS: The First Fair-Launch Chain Built for the Post-Quantum Era",
       "at": "2026-12-03T22:41:28+00:00"
+    },
+    "5601717": {
+      "title": "[ANN] z0 | Private by default | Post-quantum | ZK proofs | PoW + PoS finality",
+      "at": "2026-12-04T00:26:52+00:00"
     }
   },
   "notified_keys": [
@@ -199,6 +204,7 @@
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
-    "t:tosus the first fair launch chain built for the post quantum era"
+    "t:tosus the first fair launch chain built for the post quantum era",
+    "t:z0 private by default post quantum zk proofs pow pos finality"
   ]
 }
