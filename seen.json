@@ -118,9 +118,10 @@
     5601708,
     5601713,
     5601714,
-    5601717
+    5601717,
+    5601754
   ],
-  "max_topic_id": 5601717,
+  "max_topic_id": 5601754,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -185,6 +186,10 @@
     "5601633": {
       "title": "[ANN][TESTNET] SIWORLD (SIP) | Post-quantum private payments | Native STARK PoW",
       "at": "2026-12-04T02:11:51+00:00"
+    },
+    "5601754": {
+      "title": "[ANN] TrapCoin (TRAP) | RandomX CPU mining | Fair launch, no premine",
+      "at": "2026-12-04T14:12:42+00:00"
     }
   },
   "notified_keys": [
@@ -197,6 +202,7 @@
     "c:native2|btcn2",
     "c:novarion|nvr",
     "c:siworld|sip",
+    "c:trapcoin|trap",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
@@ -212,6 +218,7 @@
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
     "t:tosus the first fair launch chain built for the post quantum era",
+    "t:trapcoin trap randomx cpu mining fair launch no premine",
     "t:z0 private by default post quantum zk proofs pow pos finality"
   ]
 }
