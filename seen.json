@@ -121,9 +121,10 @@
     5601717,
     5601754,
     5601777,
-    5601792
+    5601792,
+    5601806
   ],
-  "max_topic_id": 5601792,
+  "max_topic_id": 5601806,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -196,6 +197,10 @@
     "5601792": {
       "title": "[ANN][LBUD] Lousbud Coin | The Québec coin | KawPoW | 1% PPLNS pool | Solana bri",
       "at": "2026-12-04T22:58:25+00:00"
+    },
+    "5601806": {
+      "title": "[ANN] Q512 | NINJA LAUNCH | Post-quantum CPU coin | Encrypted cargo | No premine",
+      "at": "2026-12-05T02:59:04+00:00"
     }
   },
   "notified_keys": [
@@ -222,6 +227,7 @@
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
+    "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
