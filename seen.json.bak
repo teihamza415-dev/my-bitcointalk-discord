@@ -130,9 +130,10 @@
     5601919,
     5601949,
     5601973,
-    5601977
+    5601977,
+    5601984
   ],
-  "max_topic_id": 5601977,
+  "max_topic_id": 5601984,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -233,6 +234,10 @@
     "5601973": {
       "title": "[ANN] Kryvon (KRVN) - World's Most Lightweight Post-Quantum Chain",
       "at": "2026-12-06T16:31:53+00:00"
+    },
+    "5601984": {
+      "title": "[ANN][RIC] Riecoin Reborn - Riecoin Core 2612 & rieMiner 2612 (CPU mining)",
+      "at": "2026-12-06T19:31:53+00:00"
     }
   },
   "notified_keys": [
@@ -250,6 +255,7 @@
     "c:powmachina|powm",
     "c:qutherchain|qth",
     "c:reedcom|rdm",
+    "c:riecoin|ric",
     "c:siworld|sip",
     "c:trapcoin|trap",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
@@ -270,6 +276,7 @@
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
     "t:reedcom rdm pure sha 256 proof of work solo pools web wallet fau",
+    "t:ric riecoin reborn riecoin core 2612 rieminer 2612 cpu mining",
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:testnet siworld sip post quantum private payments native stark pow",
