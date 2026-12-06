@@ -128,9 +128,10 @@
     5601908,
     5601913,
     5601919,
-    5601949
+    5601949,
+    5601973
   ],
-  "max_topic_id": 5601949,
+  "max_topic_id": 5601973,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -227,6 +228,10 @@
     "5601949": {
       "title": "[ANN] REEDCOM (RDM) - Pure SHA-256 Proof-of-Work | Solo Pools | Web Wallet & Fau",
       "at": "2026-12-06T12:46:25+00:00"
+    },
+    "5601973": {
+      "title": "[ANN] Kryvon (KRVN) - World's Most Lightweight Post-Quantum Chain",
+      "at": "2026-12-06T16:31:53+00:00"
     }
   },
   "notified_keys": [
@@ -235,6 +240,7 @@
     "c:coin|shame",
     "c:frostbit|fb",
     "c:kaos|kaos",
+    "c:kryvon|krvn",
     "c:latens|ltns",
     "c:lousbud|lbud",
     "c:miners|neb",
@@ -253,6 +259,7 @@
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
     "t:kaos kaos a post quantum electronic cash",
     "t:kryptos",
+    "t:kryvon krvn world s most lightweight post quantum chain",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
