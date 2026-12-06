@@ -131,9 +131,10 @@
     5601949,
     5601973,
     5601977,
-    5601984
+    5601984,
+    5601985
   ],
-  "max_topic_id": 5601984,
+  "max_topic_id": 5601985,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -238,6 +239,10 @@
     "5601984": {
       "title": "[ANN][RIC] Riecoin Reborn - Riecoin Core 2612 & rieMiner 2612 (CPU mining)",
       "at": "2026-12-06T19:31:53+00:00"
+    },
+    "5601985": {
+      "title": "[ANN] GRAO (Grão) | Fair launch, no premine | Mineable token on Base",
+      "at": "2026-12-06T19:46:53+00:00"
     }
   },
   "notified_keys": [
@@ -264,6 +269,7 @@
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
+    "t:grao gr o fair launch no premine mineable token on base",
     "t:kaos kaos a post quantum electronic cash",
     "t:kryptos",
     "t:kryvon krvn world s most lightweight post quantum chain",
