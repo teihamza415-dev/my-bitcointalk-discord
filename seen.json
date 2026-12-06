@@ -123,9 +123,10 @@
     5601777,
     5601792,
     5601806,
-    5601877
+    5601877,
+    5601888
   ],
-  "max_topic_id": 5601877,
+  "max_topic_id": 5601888,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -202,6 +203,10 @@
     "5601806": {
       "title": "[ANN] Q512 | NINJA LAUNCH | Post-quantum CPU coin | Encrypted cargo | No premine",
       "at": "2026-12-05T02:59:04+00:00"
+    },
+    "5601888": {
+      "title": "[PRE-ANN] BTCQ – post-quantum Bitcoin Core fork | Testnet live | No premine.",
+      "at": "2026-12-06T00:00:33+00:00"
     }
   },
   "notified_keys": [
@@ -218,6 +223,7 @@
     "c:trapcoin|trap",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
+    "t:btcq post quantum bitcoin core fork testnet live no premine",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
