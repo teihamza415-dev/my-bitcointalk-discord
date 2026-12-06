@@ -126,9 +126,10 @@
     5601877,
     5601888,
     5601908,
-    5601913
+    5601913,
+    5601919
   ],
-  "max_topic_id": 5601913,
+  "max_topic_id": 5601919,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -217,6 +218,10 @@
     "5601913": {
       "title": "[ANN][QTH] Qutherchain - Super Blockchain, Pioneer of Next-Gen Layer-1 Tech",
       "at": "2026-12-06T07:15:58+00:00"
+    },
+    "5601919": {
+      "title": "[PRE-ANN] PowMachina (POWM) | CPU + GPU PoW | No premine | Mainnet Dec 21, 2026",
+      "at": "2026-12-06T08:15:58+00:00"
     }
   },
   "notified_keys": [
@@ -230,6 +235,7 @@
     "c:miners|neb",
     "c:native2|btcn2",
     "c:novarion|nvr",
+    "c:powmachina|powm",
     "c:qutherchain|qth",
     "c:siworld|sip",
     "c:trapcoin|trap",
@@ -245,6 +251,7 @@
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
+    "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
