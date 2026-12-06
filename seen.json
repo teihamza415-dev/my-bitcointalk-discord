@@ -124,9 +124,10 @@
     5601792,
     5601806,
     5601877,
-    5601888
+    5601888,
+    5601908
   ],
-  "max_topic_id": 5601888,
+  "max_topic_id": 5601908,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -207,11 +208,16 @@
     "5601888": {
       "title": "[PRE-ANN] BTCQ – post-quantum Bitcoin Core fork | Testnet live | No premine.",
       "at": "2026-12-06T00:00:33+00:00"
+    },
+    "5601908": {
+      "title": "[ANN] SHAME COIN (SHAME) | GPU SHAMEHASH | 900T supply, halves every 2 years",
+      "at": "2026-12-06T06:15:58+00:00"
     }
   },
   "notified_keys": [
     "c:amagi|amg",
     "c:camo|camo",
+    "c:coin|shame",
     "c:frostbit|fb",
     "c:kaos|kaos",
     "c:latens|ltns",
@@ -235,6 +241,7 @@
     "t:neb miners now search nasa s tess data",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
+    "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
