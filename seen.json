@@ -125,9 +125,10 @@
     5601806,
     5601877,
     5601888,
-    5601908
+    5601908,
+    5601913
   ],
-  "max_topic_id": 5601908,
+  "max_topic_id": 5601913,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -212,6 +213,10 @@
     "5601908": {
       "title": "[ANN] SHAME COIN (SHAME) | GPU SHAMEHASH | 900T supply, halves every 2 years",
       "at": "2026-12-06T06:15:58+00:00"
+    },
+    "5601913": {
+      "title": "[ANN][QTH] Qutherchain - Super Blockchain, Pioneer of Next-Gen Layer-1 Tech",
+      "at": "2026-12-06T07:15:58+00:00"
     }
   },
   "notified_keys": [
@@ -225,6 +230,7 @@
     "c:miners|neb",
     "c:native2|btcn2",
     "c:novarion|nvr",
+    "c:qutherchain|qth",
     "c:siworld|sip",
     "c:trapcoin|trap",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
@@ -241,6 +247,7 @@
     "t:neb miners now search nasa s tess data",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
+    "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:testnet siworld sip post quantum private payments native stark pow",
