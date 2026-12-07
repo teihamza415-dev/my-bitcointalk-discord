@@ -140,9 +140,10 @@
     5602031,
     5602038,
     5602049,
-    5602059
+    5602059,
+    5602086
   ],
-  "max_topic_id": 5602059,
+  "max_topic_id": 5602086,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -275,6 +276,10 @@
     "5602049": {
       "title": "[ANN] [BBLU] Pocket Miner | A New Home for NerdMiners, Real Coins Each Block.",
       "at": "2026-12-07T13:48:25+00:00"
+    },
+    "5602086": {
+      "title": "[ANN] TecnoCoin (TEC) - CPU-mined (RandomX), Windows v15, testers wanted",
+      "at": "2026-12-07T21:33:50+00:00"
     }
   },
   "notified_keys": [
@@ -299,6 +304,7 @@
     "c:reedcom|rdm",
     "c:riecoin|ric",
     "c:siworld|sip",
+    "c:tecnocoin|tec",
     "c:trapcoin|trap",
     "c:v4|btcn2",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
@@ -328,6 +334,7 @@
     "t:ric riecoin reborn riecoin core 2612 rieminer 2612 cpu mining",
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
+    "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
