@@ -134,9 +134,11 @@
     5601984,
     5601985,
     5601988,
-    5602004
+    5602004,
+    5602009,
+    5602010
   ],
-  "max_topic_id": 5602004,
+  "max_topic_id": 5602010,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -249,12 +251,21 @@
     "5601988": {
       "title": "[ANN][KRSS] Korsis | Post-Quantum PoW | 0% Premine | BTC #979,988 Fair Launch",
       "at": "2026-12-06T20:16:53+00:00"
+    },
+    "5602009": {
+      "title": "[ANN] Qrystal (PQRGB) | 21,000 quantum-resistant RGB21 crystals on Bitcoin | Whi",
+      "at": "2026-12-07T04:02:41+00:00"
+    },
+    "5602010": {
+      "title": "[ANN][TESTNET] Eonproof (EPROOF) - post-quantum proof of work, fair launch",
+      "at": "2026-12-07T04:02:41+00:00"
     }
   },
   "notified_keys": [
     "c:amagi|amg",
     "c:camo|camo",
     "c:coin|shame",
+    "c:eonproof|eproof",
     "c:frostbit|fb",
     "c:kaos|kaos",
     "c:korsis|krss",
@@ -265,6 +276,7 @@
     "c:native2|btcn2",
     "c:novarion|nvr",
     "c:powmachina|powm",
+    "c:qrystal|pqrgb",
     "c:qutherchain|qth",
     "c:reedcom|rdm",
     "c:riecoin|ric",
@@ -288,11 +300,13 @@
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
+    "t:qrystal pqrgb 21 000 quantum resistant rgb21 crystals on bitcoin whi",
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
     "t:reedcom rdm pure sha 256 proof of work solo pools web wallet fau",
     "t:ric riecoin reborn riecoin core 2612 rieminer 2612 cpu mining",
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
+    "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
     "t:tosus the first fair launch chain built for the post quantum era",
