@@ -138,9 +138,10 @@
     5602009,
     5602010,
     5602031,
-    5602038
+    5602038,
+    5602049
   ],
-  "max_topic_id": 5602038,
+  "max_topic_id": 5602049,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -269,6 +270,10 @@
     "5602038": {
       "title": "[ANN] Qased Network (QSD) | Post-Quantum L1 | Bonding-Curve Launch 12 Dec 2026",
       "at": "2026-12-07T11:33:04+00:00"
+    },
+    "5602049": {
+      "title": "[ANN] [BBLU] Pocket Miner | A New Home for NerdMiners, Real Coins Each Block.",
+      "at": "2026-12-07T13:48:25+00:00"
     }
   },
   "notified_keys": [
@@ -286,6 +291,7 @@
     "c:native2|btcn2",
     "c:network|qsd",
     "c:novarion|nvr",
+    "c:pocket|bblu",
     "c:powmachina|powm",
     "c:qrystal|pqrgb",
     "c:qutherchain|qth",
@@ -295,6 +301,7 @@
     "c:trapcoin|trap",
     "c:v4|btcn2",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
+    "t:bblu pocket miner a new home for nerdminers real coins each block",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
     "t:btcn2 v4 2 0 a new chapter not a new genesis",
     "t:btcq post quantum bitcoin core fork testnet live no premine",
