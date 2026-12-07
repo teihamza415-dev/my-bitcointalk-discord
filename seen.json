@@ -137,9 +137,10 @@
     5602004,
     5602009,
     5602010,
-    5602031
+    5602031,
+    5602038
   ],
-  "max_topic_id": 5602031,
+  "max_topic_id": 5602038,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -264,6 +265,10 @@
     "5602031": {
       "title": "[BTCN2] v4.2.0 — A New Chapter, Not a New Genesis",
       "at": "2026-12-07T10:33:03+00:00"
+    },
+    "5602038": {
+      "title": "[ANN] Qased Network (QSD) | Post-Quantum L1 | Bonding-Curve Launch 12 Dec 2026",
+      "at": "2026-12-07T11:33:04+00:00"
     }
   },
   "notified_keys": [
@@ -279,6 +284,7 @@
     "c:lousbud|lbud",
     "c:miners|neb",
     "c:native2|btcn2",
+    "c:network|qsd",
     "c:novarion|nvr",
     "c:powmachina|powm",
     "c:qrystal|pqrgb",
@@ -307,6 +313,7 @@
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
+    "t:qased network qsd post quantum l1 bonding curve launch 12 dec 2026",
     "t:qrystal pqrgb 21 000 quantum resistant rgb21 crystals on bitcoin whi",
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
     "t:reedcom rdm pure sha 256 proof of work solo pools web wallet fau",
