@@ -142,9 +142,10 @@
     5602049,
     5602059,
     5602086,
-    5602090
+    5602090,
+    5602144
   ],
-  "max_topic_id": 5602090,
+  "max_topic_id": 5602144,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -281,6 +282,10 @@
     "5602086": {
       "title": "[ANN] TecnoCoin (TEC) - CPU-mined (RandomX), Windows v15, testers wanted",
       "at": "2026-12-07T21:33:50+00:00"
+    },
+    "5602144": {
+      "title": "[ANN][TESTNET][PoW] AveraChain — Mine Alongside Bitcoin | Genesis Miners Wanted",
+      "at": "2026-12-08T11:50:05+00:00"
     }
   },
   "notified_keys": [
@@ -337,6 +342,7 @@
     "t:shamecoin new concept coin tester and commited welcome",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
+    "t:testnet pow averachain mine alongside bitcoin genesis miners wanted",
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
     "t:tosus the first fair launch chain built for the post quantum era",
