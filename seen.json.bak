@@ -143,9 +143,10 @@
     5602059,
     5602086,
     5602090,
-    5602144
+    5602144,
+    5602179
   ],
-  "max_topic_id": 5602144,
+  "max_topic_id": 5602179,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -286,6 +287,10 @@
     "5602144": {
       "title": "[ANN][TESTNET][PoW] AveraChain — Mine Alongside Bitcoin | Genesis Miners Wanted",
       "at": "2026-12-08T11:50:05+00:00"
+    },
+    "5602179": {
+      "title": "[ANN] ZIRONET (ZRN) | New Coin Experiment: Proof of Online (PoO) & Post-Quantum",
+      "at": "2026-12-08T18:35:33+00:00"
     }
   },
   "notified_keys": [
@@ -313,6 +318,7 @@
     "c:tecnocoin|tec",
     "c:trapcoin|trap",
     "c:v4|btcn2",
+    "c:zironet|zrn",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
@@ -347,6 +353,7 @@
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
     "t:tosus the first fair launch chain built for the post quantum era",
     "t:trapcoin trap randomx cpu mining fair launch no premine",
-    "t:z0 private by default post quantum zk proofs pow pos finality"
+    "t:z0 private by default post quantum zk proofs pow pos finality",
+    "t:zironet zrn new coin experiment proof of online poo post quantum"
   ]
 }
