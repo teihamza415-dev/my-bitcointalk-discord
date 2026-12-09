@@ -148,9 +148,10 @@
     5602184,
     5602191,
     5602203,
-    5602222
+    5602222,
+    5602224
   ],
-  "max_topic_id": 5602222,
+  "max_topic_id": 5602224,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -299,6 +300,10 @@
     "5602222": {
       "title": "[ANN] 8TC | SHA-256 | Merged with BCH | 30s blocks | No premine",
       "at": "2026-12-09T06:51:50+00:00"
+    },
+    "5602224": {
+      "title": "[ANN][TESTNET] Rillvector — Can three observers verify the same two blocks?",
+      "at": "2026-12-09T07:21:50+00:00"
     }
   },
   "notified_keys": [
@@ -358,6 +363,7 @@
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet pow averachain mine alongside bitcoin genesis miners wanted",
+    "t:testnet rillvector can three observers verify the same two blocks",
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
     "t:tosus the first fair launch chain built for the post quantum era",
