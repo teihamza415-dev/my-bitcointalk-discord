@@ -151,9 +151,11 @@
     5602222,
     5602224,
     5602227,
-    5602238
+    5602238,
+    5602254,
+    5602255
   ],
-  "max_topic_id": 5602238,
+  "max_topic_id": 5602255,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -314,6 +316,14 @@
     "5602238": {
       "title": "[ANN][FNX] FENIXON | SHA-256 PoW | Bitcoin Core v31 | 0% Fee Pool | Polygon wFNX",
       "at": "2026-12-09T10:51:50+00:00"
+    },
+    "5602254": {
+      "title": "!!!!!!!! NEW AN IMPROVED SHAMECOIN v4.0.1 !!!!!!!!",
+      "at": "2026-12-09T14:22:18+00:00"
+    },
+    "5602255": {
+      "title": "[ANN] SealNet (SLNT) — Fair-Launch KAWPOW GPU PoW | Native UTXO Assets (SEALGOLD",
+      "at": "2026-12-09T14:22:18+00:00"
     }
   },
   "notified_keys": [
@@ -339,6 +349,7 @@
     "c:qutherchain|qth",
     "c:reedcom|rdm",
     "c:riecoin|ric",
+    "c:sealnet|slnt",
     "c:siworld|sip",
     "c:tecnocoin|tec",
     "c:trapcoin|trap",
@@ -363,6 +374,7 @@
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
+    "t:new an improved shamecoin v4 0 1",
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
@@ -372,6 +384,7 @@
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
     "t:reedcom rdm pure sha 256 proof of work solo pools web wallet fau",
     "t:ric riecoin reborn riecoin core 2612 rieminer 2612 cpu mining",
+    "t:sealnet slnt fair launch kawpow gpu pow native utxo assets sealgold",
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
