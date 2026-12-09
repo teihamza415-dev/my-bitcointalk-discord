@@ -147,9 +147,10 @@
     5602179,
     5602184,
     5602191,
-    5602203
+    5602203,
+    5602222
   ],
-  "max_topic_id": 5602203,
+  "max_topic_id": 5602222,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -294,6 +295,10 @@
     "5602179": {
       "title": "[ANN] ZIRONET (ZRN) | New Coin Experiment: Proof of Online (PoO) & Post-Quantum",
       "at": "2026-12-08T18:35:33+00:00"
+    },
+    "5602222": {
+      "title": "[ANN] 8TC | SHA-256 | Merged with BCH | 30s blocks | No premine",
+      "at": "2026-12-09T06:51:50+00:00"
     }
   },
   "notified_keys": [
@@ -322,6 +327,7 @@
     "c:trapcoin|trap",
     "c:v4|btcn2",
     "c:zironet|zrn",
+    "t:8tc sha 256 merged with bch 30s blocks no premine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
