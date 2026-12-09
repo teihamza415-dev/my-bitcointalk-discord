@@ -149,9 +149,10 @@
     5602191,
     5602203,
     5602222,
-    5602224
+    5602224,
+    5602227
   ],
-  "max_topic_id": 5602224,
+  "max_topic_id": 5602227,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -304,6 +305,10 @@
     "5602224": {
       "title": "[ANN][TESTNET] Rillvector — Can three observers verify the same two blocks?",
       "at": "2026-12-09T07:21:50+00:00"
+    },
+    "5602227": {
+      "title": "[ANN][QRRN] Quorrin | KawPow GPU coin | No premine, no dev fee |",
+      "at": "2026-12-09T07:36:50+00:00"
     }
   },
   "notified_keys": [
@@ -324,6 +329,7 @@
     "c:pocket|bblu",
     "c:powmachina|powm",
     "c:qrystal|pqrgb",
+    "c:quorrin|qrrn",
     "c:qutherchain|qth",
     "c:reedcom|rdm",
     "c:riecoin|ric",
@@ -354,6 +360,7 @@
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
     "t:qased network qsd post quantum l1 bonding curve launch 12 dec 2026",
+    "t:qrrn quorrin kawpow gpu coin no premine no dev fee",
     "t:qrystal pqrgb 21 000 quantum resistant rgb21 crystals on bitcoin whi",
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
     "t:reedcom rdm pure sha 256 proof of work solo pools web wallet fau",
