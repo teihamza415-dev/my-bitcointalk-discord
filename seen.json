@@ -156,9 +156,10 @@
     5602255,
     5602262,
     5602267,
-    5602281
+    5602281,
+    5602283
   ],
-  "max_topic_id": 5602281,
+  "max_topic_id": 5602283,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -331,6 +332,10 @@
     "5602281": {
       "title": "[ANN] Bitcoin-03 (BTC03) | SHA-256 | Bitcoin Core fork, calibrated genesis",
       "at": "2026-12-09T17:22:41+00:00"
+    },
+    "5602283": {
+      "title": "[PRE-ANN] AURA | Post-Quantum | RandomX CPU Mining | 70M Supply | Public Testnet",
+      "at": "2026-12-09T17:37:42+00:00"
     }
   },
   "notified_keys": [
@@ -365,6 +370,7 @@
     "c:zironet|zrn",
     "t:8tc sha 256 merged with bch 30s blocks no premine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
+    "t:aura post quantum randomx cpu mining 70m supply public testnet",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
