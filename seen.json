@@ -150,9 +150,10 @@
     5602203,
     5602222,
     5602224,
-    5602227
+    5602227,
+    5602238
   ],
-  "max_topic_id": 5602227,
+  "max_topic_id": 5602238,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -309,6 +310,10 @@
     "5602227": {
       "title": "[ANN][QRRN] Quorrin | KawPow GPU coin | No premine, no dev fee |",
       "at": "2026-12-09T07:36:50+00:00"
+    },
+    "5602238": {
+      "title": "[ANN][FNX] FENIXON | SHA-256 PoW | Bitcoin Core v31 | 0% Fee Pool | Polygon wFNX",
+      "at": "2026-12-09T10:51:50+00:00"
     }
   },
   "notified_keys": [
@@ -316,6 +321,7 @@
     "c:camo|camo",
     "c:coin|shame",
     "c:eonproof|eproof",
+    "c:fenixon|fnx",
     "c:frostbit|fb",
     "c:kaos|kaos",
     "c:korsis|krss",
@@ -347,6 +353,7 @@
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
+    "t:fnx fenixon sha 256 pow bitcoin core v31 0 fee pool polygon wfnx",
     "t:grao gr o fair launch no premine mineable token on base",
     "t:kaos kaos a post quantum electronic cash",
     "t:krss korsis post quantum pow 0 premine btc 979 988 fair launch",
