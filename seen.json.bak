@@ -157,9 +157,10 @@
     5602262,
     5602267,
     5602281,
-    5602283
+    5602283,
+    5602284
   ],
-  "max_topic_id": 5602283,
+  "max_topic_id": 5602284,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -336,6 +337,10 @@
     "5602283": {
       "title": "[PRE-ANN] AURA | Post-Quantum | RandomX CPU Mining | 70M Supply | Public Testnet",
       "at": "2026-12-09T17:37:42+00:00"
+    },
+    "5602284": {
+      "title": "[ANN] VIDI (VIDI) - GPU mining, real AI inference, verified. 0 premine. Dec 17",
+      "at": "2026-12-09T17:52:41+00:00"
     }
   },
   "notified_keys": [
@@ -367,6 +372,7 @@
     "c:tecnocoin|tec",
     "c:trapcoin|trap",
     "c:v4|btcn2",
+    "c:vidi|vidi",
     "c:zironet|zrn",
     "t:8tc sha 256 merged with bch 30s blocks no premine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
@@ -410,6 +416,7 @@
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
     "t:tosus the first fair launch chain built for the post quantum era",
     "t:trapcoin trap randomx cpu mining fair launch no premine",
+    "t:vidi vidi gpu mining real ai inference verified 0 premine dec 17",
     "t:z0 private by default post quantum zk proofs pow pos finality",
     "t:zironet zrn new coin experiment proof of online poo post quantum"
   ]
