@@ -166,9 +166,10 @@
     5602360,
     5602375,
     5602382,
-    5602424
+    5602424,
+    5602499
   ],
-  "max_topic_id": 5602424,
+  "max_topic_id": 5602499,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -373,6 +374,10 @@
     "5602424": {
       "title": "[ANN][FDCX] FearDC - fair-launch GPU proof-of-work, no premine, no dev tax",
       "at": "2026-12-10T14:24:19+00:00"
+    },
+    "5602499": {
+      "title": "[ANN][PoW] Altbase Network Mainnet Launch | ALTB / ALTCS",
+      "at": "2026-12-10T21:54:43+00:00"
     }
   },
   "notified_keys": [
@@ -435,6 +440,7 @@
     "t:neb miners now search nasa s tess data",
     "t:new an improved shamecoin v4 0 1",
     "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
+    "t:pow altbase network mainnet launch altb altcs",
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
