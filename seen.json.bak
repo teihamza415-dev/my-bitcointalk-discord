@@ -165,9 +165,10 @@
     5602343,
     5602360,
     5602375,
-    5602382
+    5602382,
+    5602424
   ],
-  "max_topic_id": 5602382,
+  "max_topic_id": 5602424,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -368,6 +369,10 @@
     "5602375": {
       "title": "[ANN] KUNODA | PoW GhostRider  + Smartnodes | 120s Block | 500K Collateral",
       "at": "2026-12-10T10:08:54+00:00"
+    },
+    "5602424": {
+      "title": "[ANN][FDCX] FearDC - fair-launch GPU proof-of-work, no premine, no dev tax",
+      "at": "2026-12-10T14:24:19+00:00"
     }
   },
   "notified_keys": [
@@ -377,6 +382,7 @@
     "c:coin|shame",
     "c:coin|shbc",
     "c:eonproof|eproof",
+    "c:feardc|fdcx",
     "c:fenixon|fnx",
     "c:frostbit|fb",
     "c:kaos|kaos",
@@ -415,6 +421,7 @@
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
+    "t:fdcx feardc fair launch gpu proof of work no premine no dev tax",
     "t:fnx fenixon sha 256 pow bitcoin core v31 0 fee pool polygon wfnx",
     "t:grao gr o fair launch no premine mineable token on base",
     "t:kaos kaos a post quantum electronic cash",
