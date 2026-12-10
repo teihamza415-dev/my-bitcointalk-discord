@@ -158,9 +158,10 @@
     5602267,
     5602281,
     5602283,
-    5602284
+    5602284,
+    5602336
   ],
-  "max_topic_id": 5602284,
+  "max_topic_id": 5602336,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -341,6 +342,10 @@
     "5602284": {
       "title": "[ANN] VIDI (VIDI) - GPU mining, real AI inference, verified. 0 premine. Dec 17",
       "at": "2026-12-09T17:52:41+00:00"
+    },
+    "5602336": {
+      "title": "[ANN] PCoin (PCN)an independent Layer-1 blockchain[RandomX] [Quantum-resistant]",
+      "at": "2026-12-10T01:38:05+00:00"
     }
   },
   "notified_keys": [
@@ -360,6 +365,7 @@
     "c:native2|btcn2",
     "c:network|qsd",
     "c:novarion|nvr",
+    "c:pcoin|pcn",
     "c:pocket|bblu",
     "c:powmachina|powm",
     "c:qrystal|pqrgb",
@@ -396,6 +402,7 @@
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
     "t:new an improved shamecoin v4 0 1",
+    "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
