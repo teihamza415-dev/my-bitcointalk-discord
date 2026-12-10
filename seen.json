@@ -162,9 +162,10 @@
     5602284,
     5602336,
     5602341,
-    5602343
+    5602343,
+    5602360
   ],
-  "max_topic_id": 5602343,
+  "max_topic_id": 5602360,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
