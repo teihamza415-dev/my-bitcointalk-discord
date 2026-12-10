@@ -163,9 +163,10 @@
     5602336,
     5602341,
     5602343,
-    5602360
+    5602360,
+    5602375
   ],
-  "max_topic_id": 5602360,
+  "max_topic_id": 5602375,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -362,6 +363,10 @@
     "5602219": {
       "title": "Quidcoin (QDC): experimental post-quantum PoW coin",
       "at": "2026-12-10T03:53:32+00:00"
+    },
+    "5602375": {
+      "title": "[ANN] KUNODA | PoW GhostRider  + Smartnodes | 120s Block | 500K Collateral",
+      "at": "2026-12-10T10:08:54+00:00"
     }
   },
   "notified_keys": [
@@ -415,6 +420,7 @@
     "t:krss korsis post quantum pow 0 premine btc 979 988 fair launch",
     "t:kryptos",
     "t:kryvon krvn world s most lightweight post quantum chain",
+    "t:kunoda pow ghostrider smartnodes 120s block 500k collateral",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
