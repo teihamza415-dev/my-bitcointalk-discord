@@ -159,9 +159,10 @@
     5602281,
     5602283,
     5602284,
-    5602336
+    5602336,
+    5602341
   ],
-  "max_topic_id": 5602336,
+  "max_topic_id": 5602341,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -346,6 +347,10 @@
     "5602336": {
       "title": "[ANN] PCoin (PCN)an independent Layer-1 blockchain[RandomX] [Quantum-resistant]",
       "at": "2026-12-10T01:38:05+00:00"
+    },
+    "5602341": {
+      "title": "[ANN] Shbeeb Coin (SHBC) | GPU mining that trains an AI model | Bitcoin Core fork | no premine, no I",
+      "at": "2026-12-10T02:23:05+00:00"
     }
   },
   "notified_keys": [
@@ -353,6 +358,7 @@
     "c:bitcoin|btc03",
     "c:camo|camo",
     "c:coin|shame",
+    "c:coin|shbc",
     "c:eonproof|eproof",
     "c:fenixon|fnx",
     "c:frostbit|fb",
@@ -415,6 +421,7 @@
     "t:sealnet slnt fair launch kawpow gpu pow native utxo assets sealgold",
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
+    "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet pow averachain mine alongside bitcoin genesis miners wanted",
