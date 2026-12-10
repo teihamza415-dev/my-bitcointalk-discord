@@ -148,6 +148,7 @@
     5602184,
     5602191,
     5602203,
+    5602219,
     5602222,
     5602224,
     5602227,
@@ -356,6 +357,10 @@
     "5602343": {
       "title": "[ANN][TESTNET] NAU (New Gold) - CPU-mined, 21M supply, no premine",
       "at": "2026-12-10T02:53:05+00:00"
+    },
+    "5602219": {
+      "title": "Quidcoin (QDC): experimental post-quantum PoW coin",
+      "at": "2026-12-10T03:53:32+00:00"
     }
   },
   "notified_keys": [
@@ -380,6 +385,7 @@
     "c:pocket|bblu",
     "c:powmachina|powm",
     "c:qrystal|pqrgb",
+    "c:quidcoin|qdc",
     "c:quorrin|qrrn",
     "c:qutherchain|qth",
     "c:reedcom|rdm",
@@ -421,6 +427,7 @@
     "t:qrrn quorrin kawpow gpu coin no premine no dev fee",
     "t:qrystal pqrgb 21 000 quantum resistant rgb21 crystals on bitcoin whi",
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
+    "t:quidcoin qdc experimental post quantum pow coin",
     "t:reedcom rdm pure sha 256 proof of work solo pools web wallet fau",
     "t:ric riecoin reborn riecoin core 2612 rieminer 2612 cpu mining",
     "t:sealnet slnt fair launch kawpow gpu pow native utxo assets sealgold",
