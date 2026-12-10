@@ -160,9 +160,10 @@
     5602283,
     5602284,
     5602336,
-    5602341
+    5602341,
+    5602343
   ],
-  "max_topic_id": 5602341,
+  "max_topic_id": 5602343,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -351,6 +352,10 @@
     "5602341": {
       "title": "[ANN] Shbeeb Coin (SHBC) | GPU mining that trains an AI model | Bitcoin Core fork | no premine, no I",
       "at": "2026-12-10T02:23:05+00:00"
+    },
+    "5602343": {
+      "title": "[ANN][TESTNET] NAU (New Gold) - CPU-mined, 21M supply, no premine",
+      "at": "2026-12-10T02:53:05+00:00"
     }
   },
   "notified_keys": [
@@ -424,6 +429,7 @@
     "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
+    "t:testnet nau new gold cpu mined 21m supply no premine",
     "t:testnet pow averachain mine alongside bitcoin genesis miners wanted",
     "t:testnet rillvector can three observers verify the same two blocks",
     "t:testnet siworld sip post quantum private payments native stark pow",
