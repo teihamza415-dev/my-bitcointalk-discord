@@ -167,9 +167,10 @@
     5602375,
     5602382,
     5602424,
-    5602499
+    5602499,
+    5602516
   ],
-  "max_topic_id": 5602499,
+  "max_topic_id": 5602516,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -378,11 +379,16 @@
     "5602499": {
       "title": "[ANN][PoW] Altbase Network Mainnet Launch | ALTB / ALTCS",
       "at": "2026-12-10T21:54:43+00:00"
+    },
+    "5602516": {
+      "title": "[ANN] Blokun (BLUN) - post-quantum, browser-mined, no premine | Mainnet opens Dec 11 2026 03:01 UTC",
+      "at": "2026-12-11T01:25:10+00:00"
     }
   },
   "notified_keys": [
     "c:amagi|amg",
     "c:bitcoin|btc03",
+    "c:blokun|blun",
     "c:camo|camo",
     "c:coin|shame",
     "c:coin|shbc",
@@ -420,6 +426,7 @@
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
+    "t:blokun blun post quantum browser mined no premine mainnet opens dec 11 2026 03 01 utc",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
     "t:btcn2 v4 2 0 a new chapter not a new genesis",
     "t:btcq post quantum bitcoin core fork testnet live no premine",
