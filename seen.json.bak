@@ -168,9 +168,10 @@
     5602382,
     5602424,
     5602499,
-    5602516
+    5602516,
+    5602524
   ],
-  "max_topic_id": 5602516,
+  "max_topic_id": 5602524,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -383,6 +384,10 @@
     "5602516": {
       "title": "[ANN] Blokun (BLUN) - post-quantum, browser-mined, no premine | Mainnet opens Dec 11 2026 03:01 UTC",
       "at": "2026-12-11T01:25:10+00:00"
+    },
+    "5602524": {
+      "title": "[ANN][TESTNET] PQChain (PQC) — Pure-Rust Post-Quantum PoW L1 (ML-DSA-65 / SLH-DS",
+      "at": "2026-12-11T04:40:09+00:00"
     }
   },
   "notified_keys": [
@@ -408,6 +413,7 @@
     "c:pcoin|pcn",
     "c:pocket|bblu",
     "c:powmachina|powm",
+    "c:pqchain|pqc",
     "c:qrystal|pqrgb",
     "c:quidcoin|qdc",
     "c:quorrin|qrrn",
@@ -466,6 +472,7 @@
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet nau new gold cpu mined 21m supply no premine",
     "t:testnet pow averachain mine alongside bitcoin genesis miners wanted",
+    "t:testnet pqchain pqc pure rust post quantum pow l1 ml dsa 65 slh ds",
     "t:testnet rillvector can three observers verify the same two blocks",
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
