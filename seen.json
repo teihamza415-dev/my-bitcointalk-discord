@@ -176,9 +176,10 @@
     5602679,
     5602680,
     5602698,
-    5602711
+    5602711,
+    5602714
   ],
-  "max_topic_id": 5602711,
+  "max_topic_id": 5602714,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -407,10 +408,15 @@
     "5602698": {
       "title": "[ANN] Bitcoin Qnics (BQN) - Quantum-Proof Bitcoin | ML-DSA | RandomX CPU",
       "at": "2026-12-12T19:43:33+00:00"
+    },
+    "5602714": {
+      "title": "[ANN] (PLNM) PlenumCore - 240 second KawPow chain (GPU mining)",
+      "at": "2026-12-12T21:58:32+00:00"
     }
   },
   "notified_keys": [
     "c:amagi|amg",
+    "c:ann|plnm",
     "c:bitcoin|btc03",
     "c:blokun|blun",
     "c:camo|camo",
@@ -477,6 +483,7 @@
     "t:new an improved shamecoin v4 0 1",
     "t:new improved shame coin",
     "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
+    "t:plnm plenumcore 240 second kawpow chain gpu mining",
     "t:pow altbase network mainnet launch altb altcs",
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
