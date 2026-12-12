@@ -174,9 +174,10 @@
     5602548,
     5602609,
     5602679,
-    5602680
+    5602680,
+    5602698
   ],
-  "max_topic_id": 5602680,
+  "max_topic_id": 5602698,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -401,6 +402,10 @@
     "5602679": {
       "title": "[ANN] Nember (NEMB) | GPU mining for old cards | No premine | Mainnet live",
       "at": "2026-12-12T16:43:05+00:00"
+    },
+    "5602698": {
+      "title": "[ANN] Bitcoin Qnics (BQN) - Quantum-Proof Bitcoin | ML-DSA | RandomX CPU",
+      "at": "2026-12-12T19:43:33+00:00"
     }
   },
   "notified_keys": [
@@ -428,6 +433,7 @@
     "c:pocket|bblu",
     "c:powmachina|powm",
     "c:pqchain|pqc",
+    "c:qnics|bqn",
     "c:qrystal|pqrgb",
     "c:quidcoin|qdc",
     "c:quorrin|qrrn",
@@ -446,6 +452,7 @@
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
+    "t:bitcoin qnics bqn quantum proof bitcoin ml dsa randomx cpu",
     "t:blokun blun post quantum browser mined no premine mainnet opens dec 11 2026 03 01 utc",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
     "t:btcn2 v4 2 0 a new chapter not a new genesis",
