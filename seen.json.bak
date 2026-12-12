@@ -178,9 +178,10 @@
     5602698,
     5602711,
     5602714,
-    5602715
+    5602715,
+    5602716
   ],
-  "max_topic_id": 5602715,
+  "max_topic_id": 5602716,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -417,6 +418,10 @@
     "5602715": {
       "title": "[ANN] QNova (QNV) – CPU miners wanted for a post-quantum testnet",
       "at": "2026-12-12T22:28:32+00:00"
+    },
+    "5602716": {
+      "title": "[PRE-ANN] Project Lode - Extending Proof of Work at the Protocol Level | KawPoW",
+      "at": "2026-12-12T22:43:32+00:00"
     }
   },
   "notified_keys": [
@@ -493,6 +498,7 @@
     "t:pow altbase network mainnet launch altb altcs",
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
+    "t:project lode extending proof of work at the protocol level kawpow",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
     "t:qased network qsd post quantum l1 bonding curve launch 12 dec 2026",
     "t:qnova qnv cpu miners wanted for a post quantum testnet",
