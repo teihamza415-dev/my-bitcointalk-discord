@@ -172,9 +172,10 @@
     5602524,
     5602534,
     5602548,
-    5602609
+    5602609,
+    5602679
   ],
-  "max_topic_id": 5602609,
+  "max_topic_id": 5602679,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -395,6 +396,10 @@
     "5602534": {
       "title": "NEW + IMPROVED SHAME COIN",
       "at": "2026-12-11T11:55:56+00:00"
+    },
+    "5602679": {
+      "title": "[ANN] Nember (NEMB) | GPU mining for old cards | No premine | Mainnet live",
+      "at": "2026-12-12T16:43:05+00:00"
     }
   },
   "notified_keys": [
@@ -415,6 +420,7 @@
     "c:lousbud|lbud",
     "c:miners|neb",
     "c:native2|btcn2",
+    "c:nember|nemb",
     "c:network|qsd",
     "c:novarion|nvr",
     "c:pcoin|pcn",
@@ -458,6 +464,7 @@
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
+    "t:nember nemb gpu mining for old cards no premine mainnet live",
     "t:new an improved shamecoin v4 0 1",
     "t:new improved shame coin",
     "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
