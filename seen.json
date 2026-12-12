@@ -177,9 +177,10 @@
     5602680,
     5602698,
     5602711,
-    5602714
+    5602714,
+    5602715
   ],
-  "max_topic_id": 5602714,
+  "max_topic_id": 5602715,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -412,6 +413,10 @@
     "5602714": {
       "title": "[ANN] (PLNM) PlenumCore - 240 second KawPow chain (GPU mining)",
       "at": "2026-12-12T21:58:32+00:00"
+    },
+    "5602715": {
+      "title": "[ANN] QNova (QNV) – CPU miners wanted for a post-quantum testnet",
+      "at": "2026-12-12T22:28:32+00:00"
     }
   },
   "notified_keys": [
@@ -441,6 +446,7 @@
     "c:powmachina|powm",
     "c:pqchain|pqc",
     "c:qnics|bqn",
+    "c:qnova|qnv",
     "c:qrystal|pqrgb",
     "c:quidcoin|qdc",
     "c:quorrin|qrrn",
@@ -489,6 +495,7 @@
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
     "t:qased network qsd post quantum l1 bonding curve launch 12 dec 2026",
+    "t:qnova qnv cpu miners wanted for a post quantum testnet",
     "t:qrrn quorrin kawpow gpu coin no premine no dev fee",
     "t:qrystal pqrgb 21 000 quantum resistant rgb21 crystals on bitcoin whi",
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
