@@ -185,9 +185,10 @@
     5602744,
     5602750,
     5602751,
-    5602770
+    5602770,
+    5602773
   ],
-  "max_topic_id": 5602770,
+  "max_topic_id": 5602773,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -444,6 +445,10 @@
     "5602770": {
       "title": "[ANN] Qubitcent (QBCT) | Seeking independent testnet operators and reviewers",
       "at": "2026-12-13T14:30:02+00:00"
+    },
+    "5602773": {
+      "title": "[ANN] Swanomaly (SWNM): mining = simulating black swans. Testnet live",
+      "at": "2026-12-13T15:00:02+00:00"
     }
   },
   "notified_keys": [
@@ -485,6 +490,7 @@
     "c:riecoin|ric",
     "c:sealnet|slnt",
     "c:siworld|sip",
+    "c:swanomaly|swnm",
     "c:tecnocoin|tec",
     "c:trapcoin|trap",
     "c:v4|btcn2",
@@ -541,6 +547,7 @@
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
+    "t:swanomaly swnm mining simulating black swans testnet live",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet nau new gold cpu mined 21m supply no premine",
