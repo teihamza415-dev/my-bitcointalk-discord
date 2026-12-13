@@ -179,9 +179,10 @@
     5602711,
     5602714,
     5602715,
-    5602716
+    5602716,
+    5602724
   ],
-  "max_topic_id": 5602716,
+  "max_topic_id": 5602724,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -422,6 +423,10 @@
     "5602716": {
       "title": "[PRE-ANN] Project Lode - Extending Proof of Work at the Protocol Level | KawPoW",
       "at": "2026-12-12T22:43:32+00:00"
+    },
+    "5602724": {
+      "title": "KYNTHRA quantum-safe e-cash paper",
+      "at": "2026-12-13T01:59:00+00:00"
     }
   },
   "notified_keys": [
@@ -486,6 +491,7 @@
     "t:kryptos",
     "t:kryvon krvn world s most lightweight post quantum chain",
     "t:kunoda pow ghostrider smartnodes 120s block 500k collateral",
+    "t:kynthra quantum safe e cash paper",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
