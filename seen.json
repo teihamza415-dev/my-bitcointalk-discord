@@ -182,9 +182,11 @@
     5602716,
     5602724,
     5602733,
-    5602744
+    5602744,
+    5602750,
+    5602751
   ],
-  "max_topic_id": 5602744,
+  "max_topic_id": 5602751,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -429,6 +431,14 @@
     "5602724": {
       "title": "KYNTHRA quantum-safe e-cash paper",
       "at": "2026-12-13T01:59:00+00:00"
+    },
+    "5602750": {
+      "title": "[BTCN2] BTC Native2  Rebooting the Spirit of Bitcoin 2009 | Core V4.2.3",
+      "at": "2026-12-13T10:45:02+00:00"
+    },
+    "5602751": {
+      "title": "[ANN] Kovium (KOV) - post-quantum signatures, reversible transfers, PoW",
+      "at": "2026-12-13T10:45:02+00:00"
     }
   },
   "notified_keys": [
@@ -436,6 +446,7 @@
     "c:ann|plnm",
     "c:bitcoin|btc03",
     "c:blokun|blun",
+    "c:btc|btcn2",
     "c:camo|camo",
     "c:coin|shame",
     "c:coin|shbc",
@@ -445,6 +456,7 @@
     "c:frostbit|fb",
     "c:kaos|kaos",
     "c:korsis|krss",
+    "c:kovium|kov",
     "c:kryvon|krvn",
     "c:latens|ltns",
     "c:lousbud|lbud",
@@ -480,6 +492,7 @@
     "t:bitcoin qnics bqn quantum proof bitcoin ml dsa randomx cpu",
     "t:blokun blun post quantum browser mined no premine mainnet opens dec 11 2026 03 01 utc",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
+    "t:btcn2 btc native2 rebooting the spirit of bitcoin 2009 core v4 2 3",
     "t:btcn2 v4 2 0 a new chapter not a new genesis",
     "t:btcq post quantum bitcoin core fork testnet live no premine",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
@@ -489,6 +502,7 @@
     "t:fnx fenixon sha 256 pow bitcoin core v31 0 fee pool polygon wfnx",
     "t:grao gr o fair launch no premine mineable token on base",
     "t:kaos kaos a post quantum electronic cash",
+    "t:kovium kov post quantum signatures reversible transfers pow",
     "t:krss korsis post quantum pow 0 premine btc 979 988 fair launch",
     "t:kryptos",
     "t:kryvon krvn world s most lightweight post quantum chain",
