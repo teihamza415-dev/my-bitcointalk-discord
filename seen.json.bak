@@ -190,9 +190,10 @@
     5602821,
     5602841,
     5602845,
-    5602870
+    5602870,
+    5602875
   ],
-  "max_topic_id": 5602870,
+  "max_topic_id": 5602875,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -469,6 +470,10 @@
     "5602870": {
       "title": "[ANN][QUR] Quring — 0% premine PoW, dual post-quantum sigs, pioneers wanted",
       "at": "2026-12-14T15:17:25+00:00"
+    },
+    "5602875": {
+      "title": "[ANN] Havenite (HAVN) | KawPoW | Fair launch Jan 9 2027 18:00 UTC | No premine",
+      "at": "2026-12-14T15:47:24+00:00"
     }
   },
   "notified_keys": [
@@ -485,6 +490,7 @@
     "c:feardc|fdcx",
     "c:fenixon|fnx",
     "c:frostbit|fb",
+    "c:havenite|havn",
     "c:kaos|kaos",
     "c:korsis|krss",
     "c:kovium|kov",
@@ -538,6 +544,7 @@
     "t:fdcx feardc fair launch gpu proof of work no premine no dev tax",
     "t:fnx fenixon sha 256 pow bitcoin core v31 0 fee pool polygon wfnx",
     "t:grao gr o fair launch no premine mineable token on base",
+    "t:havenite havn kawpow fair launch jan 9 2027 18 00 utc no premine",
     "t:kaos kaos a post quantum electronic cash",
     "t:kovium kov post quantum signatures reversible transfers pow",
     "t:krss korsis post quantum pow 0 premine btc 979 988 fair launch",
