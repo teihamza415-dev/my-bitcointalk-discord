@@ -191,9 +191,11 @@
     5602841,
     5602845,
     5602870,
-    5602875
+    5602875,
+    5602879,
+    5602880
   ],
-  "max_topic_id": 5602875,
+  "max_topic_id": 5602880,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -474,6 +476,14 @@
     "5602875": {
       "title": "[ANN] Havenite (HAVN) | KawPoW | Fair launch Jan 9 2027 18:00 UTC | No premine",
       "at": "2026-12-14T15:47:24+00:00"
+    },
+    "5602879": {
+      "title": "[ANN] Nostra | post-quantum proof of work | two signatures on every payment | scrypt | mainnet live",
+      "at": "2026-12-14T17:02:24+00:00"
+    },
+    "5602880": {
+      "title": "PERSONA BLOCKCHAIN — HATCH COIN (HATCH)",
+      "at": "2026-12-14T17:02:24+00:00"
     }
   },
   "notified_keys": [
@@ -484,6 +494,7 @@
     "c:btc|btcn2",
     "c:camo|camo",
     "c:coin|crim",
+    "c:coin|hatch",
     "c:coin|shame",
     "c:coin|shbc",
     "c:eonproof|eproof",
@@ -559,7 +570,9 @@
     "t:nember nemb gpu mining for old cards no premine mainnet live",
     "t:new an improved shamecoin v4 0 1",
     "t:new improved shame coin",
+    "t:nostra post quantum proof of work two signatures on every payment scrypt mainnet live",
     "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
+    "t:persona blockchain hatch coin hatch",
     "t:plnm plenumcore 240 second kawpow chain gpu mining",
     "t:pow altbase network mainnet launch altb altcs",
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
