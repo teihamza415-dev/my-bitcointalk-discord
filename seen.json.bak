@@ -188,9 +188,10 @@
     5602770,
     5602773,
     5602821,
-    5602841
+    5602841,
+    5602845
   ],
-  "max_topic_id": 5602841,
+  "max_topic_id": 5602845,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -459,6 +460,10 @@
     "5602841": {
       "title": "[ANN] TENRAI (TRAI) • Hybrid PoW + PoS • Quantum Secure • 50–100 BPS • ZK",
       "at": "2026-12-14T10:01:59+00:00"
+    },
+    "5602845": {
+      "title": "ArtCoin: proof-of-work where every block is also a piece of art",
+      "at": "2026-12-14T11:31:59+00:00"
     }
   },
   "notified_keys": [
@@ -510,6 +515,7 @@
     "c:zironet|zrn",
     "t:8tc sha 256 merged with bch 30s blocks no premine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
+    "t:artcoin proof of work where every block is also a piece of art",
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
