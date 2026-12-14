@@ -187,9 +187,10 @@
     5602751,
     5602770,
     5602773,
-    5602821
+    5602821,
+    5602841
   ],
-  "max_topic_id": 5602821,
+  "max_topic_id": 5602841,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -454,6 +455,10 @@
     "5602821": {
       "title": "[ANN] CRIM COIN (CRIM) - new 4-algorithm ASIC coin - first release",
       "at": "2026-12-14T06:01:17+00:00"
+    },
+    "5602841": {
+      "title": "[ANN] TENRAI (TRAI) • Hybrid PoW + PoS • Quantum Secure • 50–100 BPS • ZK",
+      "at": "2026-12-14T10:01:59+00:00"
     }
   },
   "notified_keys": [
@@ -498,6 +503,7 @@
     "c:siworld|sip",
     "c:swanomaly|swnm",
     "c:tecnocoin|tec",
+    "c:tenrai|trai",
     "c:trapcoin|trap",
     "c:v4|btcn2",
     "c:vidi|vidi",
@@ -556,6 +562,7 @@
     "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
     "t:swanomaly swnm mining simulating black swans testnet live",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
+    "t:tenrai trai hybrid pow pos quantum secure 50 100 bps zk",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet nau new gold cpu mined 21m supply no premine",
     "t:testnet pow averachain mine alongside bitcoin genesis miners wanted",
