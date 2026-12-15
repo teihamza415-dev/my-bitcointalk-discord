@@ -193,9 +193,10 @@
     5602870,
     5602875,
     5602879,
-    5602880
+    5602880,
+    5602911
   ],
-  "max_topic_id": 5602880,
+  "max_topic_id": 5602911,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -484,6 +485,10 @@
     "5602880": {
       "title": "PERSONA BLOCKCHAIN — HATCH COIN (HATCH)",
       "at": "2026-12-14T17:02:24+00:00"
+    },
+    "5602911": {
+      "title": "[ANN] LORA Chain (LRB) | EVM Layer 1 for data value | Global Pioneer Program",
+      "at": "2026-12-15T04:03:16+00:00"
     }
   },
   "notified_keys": [
@@ -493,6 +498,7 @@
     "c:blokun|blun",
     "c:btc|btcn2",
     "c:camo|camo",
+    "c:chain|lrb",
     "c:coin|crim",
     "c:coin|hatch",
     "c:coin|shame",
@@ -565,6 +571,7 @@
     "t:kynthra quantum safe e cash paper",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
+    "t:lora chain lrb evm layer 1 for data value global pioneer program",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
     "t:nember nemb gpu mining for old cards no premine mainnet live",
