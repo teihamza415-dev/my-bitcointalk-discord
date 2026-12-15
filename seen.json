@@ -197,9 +197,10 @@
     5602911,
     5602932,
     5602952,
-    5602955
+    5602955,
+    5602956
   ],
-  "max_topic_id": 5602955,
+  "max_topic_id": 5602956,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -504,6 +505,10 @@
     "5602955": {
       "title": "[ANN][CRN] Cairn — PoW with mandatory post-quantum signatures (ML-DSA-65) and a",
       "at": "2026-12-15T12:49:14+00:00"
+    },
+    "5602956": {
+      "title": "[ANN][LTRM][CTO] Litoreum - Community Takeover | GhostRider (CPU/GPU) | Active P",
+      "at": "2026-12-15T13:04:14+00:00"
     }
   },
   "notified_keys": [
@@ -529,6 +534,7 @@
     "c:kovium|kov",
     "c:kryvon|krvn",
     "c:latens|ltns",
+    "c:litoreum|ltrm",
     "c:lousbud|lbud",
     "c:miners|neb",
     "c:native2|btcn2",
@@ -590,6 +596,7 @@
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
+    "t:ltrm cto litoreum community takeover ghostrider cpu gpu active p",
     "t:mastercoin is back and we are asking you to try to break it",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
