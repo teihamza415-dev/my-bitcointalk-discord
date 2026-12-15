@@ -196,9 +196,10 @@
     5602880,
     5602911,
     5602932,
-    5602952
+    5602952,
+    5602955
   ],
-  "max_topic_id": 5602952,
+  "max_topic_id": 5602955,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -499,6 +500,10 @@
     "5602952": {
       "title": "Mastercoin is back — and we are asking you to try to break it",
       "at": "2026-12-15T12:19:14+00:00"
+    },
+    "5602955": {
+      "title": "[ANN][CRN] Cairn — PoW with mandatory post-quantum signatures (ML-DSA-65) and a",
+      "at": "2026-12-15T12:49:14+00:00"
     }
   },
   "notified_keys": [
@@ -507,6 +512,7 @@
     "c:bitcoin|btc03",
     "c:blokun|blun",
     "c:btc|btcn2",
+    "c:cairn|crn",
     "c:camo|camo",
     "c:chain|lrb",
     "c:coin|crim",
@@ -567,6 +573,7 @@
     "t:btcq post quantum bitcoin core fork testnet live no premine",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:crim coin crim new 4 algorithm asic coin first release",
+    "t:crn cairn pow with mandatory post quantum signatures ml dsa 65 and a",
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
     "t:fdcx feardc fair launch gpu proof of work no premine no dev tax",
