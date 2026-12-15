@@ -195,9 +195,10 @@
     5602879,
     5602880,
     5602911,
-    5602932
+    5602932,
+    5602952
   ],
-  "max_topic_id": 5602932,
+  "max_topic_id": 5602952,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -494,6 +495,10 @@
     "5602932": {
       "title": "[ANN] Parallax (PLX)  Scrypt PoW Cryptocurrency  Download Wallet and Miner",
       "at": "2026-12-15T08:48:57+00:00"
+    },
+    "5602952": {
+      "title": "Mastercoin is back — and we are asking you to try to break it",
+      "at": "2026-12-15T12:19:14+00:00"
     }
   },
   "notified_keys": [
@@ -578,6 +583,7 @@
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
+    "t:mastercoin is back and we are asking you to try to break it",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
     "t:nember nemb gpu mining for old cards no premine mainnet live",
