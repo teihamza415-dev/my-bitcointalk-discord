@@ -194,9 +194,10 @@
     5602875,
     5602879,
     5602880,
-    5602911
+    5602911,
+    5602932
   ],
-  "max_topic_id": 5602911,
+  "max_topic_id": 5602932,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -489,6 +490,10 @@
     "5602911": {
       "title": "[ANN] LORA Chain (LRB) | EVM Layer 1 for data value | Global Pioneer Program",
       "at": "2026-12-15T04:03:16+00:00"
+    },
+    "5602932": {
+      "title": "[ANN] Parallax (PLX)  Scrypt PoW Cryptocurrency  Download Wallet and Miner",
+      "at": "2026-12-15T08:48:57+00:00"
     }
   },
   "notified_keys": [
@@ -519,6 +524,7 @@
     "c:nember|nemb",
     "c:network|qsd",
     "c:novarion|nvr",
+    "c:parallax|plx",
     "c:pcoin|pcn",
     "c:pocket|bblu",
     "c:powmachina|powm",
@@ -578,6 +584,7 @@
     "t:new an improved shamecoin v4 0 1",
     "t:new improved shame coin",
     "t:nostra post quantum proof of work two signatures on every payment scrypt mainnet live",
+    "t:parallax plx scrypt pow cryptocurrency download wallet and miner",
     "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
     "t:persona blockchain hatch coin hatch",
     "t:plnm plenumcore 240 second kawpow chain gpu mining",
