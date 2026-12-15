@@ -201,9 +201,10 @@
     5602956,
     5602958,
     5602987,
-    5603001
+    5603001,
+    5603006
   ],
-  "max_topic_id": 5603001,
+  "max_topic_id": 5603006,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -520,6 +521,10 @@
     "5602987": {
       "title": "[ANN][XCL] Project XCL | Scrypt PoW | 1-min | 0% fee | +50% bonus | open books",
       "at": "2026-12-15T16:34:39+00:00"
+    },
+    "5603006": {
+      "title": "[ANN] DePaN - decentralized payment network - proof of use",
+      "at": "2026-12-15T20:35:04+00:00"
     }
   },
   "notified_keys": [
@@ -593,6 +598,7 @@
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:crim coin crim new 4 algorithm asic coin first release",
     "t:crn cairn pow with mandatory post quantum signatures ml dsa 65 and a",
+    "t:depan decentralized payment network proof of use",
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
     "t:fdcx feardc fair launch gpu proof of work no premine no dev tax",
