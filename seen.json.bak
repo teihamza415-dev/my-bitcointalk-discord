@@ -202,9 +202,10 @@
     5602958,
     5602987,
     5603001,
-    5603006
+    5603006,
+    5603007
   ],
-  "max_topic_id": 5603006,
+  "max_topic_id": 5603007,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -525,6 +526,10 @@
     "5603006": {
       "title": "[ANN] DePaN - decentralized payment network - proof of use",
       "at": "2026-12-15T20:35:04+00:00"
+    },
+    "5603007": {
+      "title": "[COIN] Coin — RandomX v2 | CPU Mining | Unofficial Community Discussion",
+      "at": "2026-12-15T21:05:04+00:00"
     }
   },
   "notified_keys": [
@@ -536,6 +541,7 @@
     "c:cairn|crn",
     "c:camo|camo",
     "c:chain|lrb",
+    "c:coin|coin",
     "c:coin|crim",
     "c:coin|hatch",
     "c:coin|shame",
@@ -596,6 +602,7 @@
     "t:btcn2 v4 2 0 a new chapter not a new genesis",
     "t:btcq post quantum bitcoin core fork testnet live no premine",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
+    "t:coin coin randomx v2 cpu mining unofficial community discussion",
     "t:crim coin crim new 4 algorithm asic coin first release",
     "t:crn cairn pow with mandatory post quantum signatures ml dsa 65 and a",
     "t:depan decentralized payment network proof of use",
