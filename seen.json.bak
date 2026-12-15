@@ -199,9 +199,10 @@
     5602952,
     5602955,
     5602956,
-    5602958
+    5602958,
+    5602987
   ],
-  "max_topic_id": 5602958,
+  "max_topic_id": 5602987,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -514,6 +515,10 @@
     "5602958": {
       "title": "[ANN][ULV] Ulvantis - KawPow GPU coin | No premine, no dev fee | 90s blocks",
       "at": "2026-12-15T13:34:14+00:00"
+    },
+    "5602987": {
+      "title": "[ANN][XCL] Project XCL | Scrypt PoW | 1-min | 0% fee | +50% bonus | open books",
+      "at": "2026-12-15T16:34:39+00:00"
     }
   },
   "notified_keys": [
@@ -551,6 +556,7 @@
     "c:pocket|bblu",
     "c:powmachina|powm",
     "c:pqchain|pqc",
+    "c:project|xcl",
     "c:qnics|bqn",
     "c:qnova|qnv",
     "c:qrystal|pqrgb",
@@ -647,6 +653,7 @@
     "t:trapcoin trap randomx cpu mining fair launch no premine",
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
     "t:vidi vidi gpu mining real ai inference verified 0 premine dec 17",
+    "t:xcl project xcl scrypt pow 1 min 0 fee 50 bonus open books",
     "t:z0 private by default post quantum zk proofs pow pos finality",
     "t:zironet zrn new coin experiment proof of online poo post quantum"
   ]
