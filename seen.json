@@ -206,9 +206,10 @@
     5603007,
     5603029,
     5603064,
-    5603134
+    5603134,
+    5603149
   ],
-  "max_topic_id": 5603134,
+  "max_topic_id": 5603149,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -537,6 +538,10 @@
     "5603029": {
       "title": "[ANN] Tachyon Coin (TCH) | PoW layer 1 | No premine | Mainnet live",
       "at": "2026-12-16T01:50:27+00:00"
+    },
+    "5603149": {
+      "title": "[ANN] SwiftMonero — Open-source Monero wallet | v0.2.13",
+      "at": "2026-12-16T21:36:43+00:00"
     }
   },
   "notified_keys": [
@@ -662,6 +667,7 @@
     "t:shamecoin new concept coin tester and commited welcome",
     "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
     "t:swanomaly swnm mining simulating black swans testnet live",
+    "t:swiftmonero open source monero wallet v0 2 13",
     "t:tachyon coin tch pow layer 1 no premine mainnet live",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:tenrai trai hybrid pow pos quantum secure 50 100 bps zk",
