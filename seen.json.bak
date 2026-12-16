@@ -208,9 +208,10 @@
     5603064,
     5603134,
     5603149,
-    5603155
+    5603155,
+    5603159
   ],
-  "max_topic_id": 5603155,
+  "max_topic_id": 5603159,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -547,6 +548,10 @@
     "5603155": {
       "title": "[ANN] Crypternis (CRPN) | Quantum-safe PoS | ML-DSA-87 | Testnet v2 | No ICO",
       "at": "2026-12-16T22:22:06+00:00"
+    },
+    "5603159": {
+      "title": "[ANN] Veinium (VNM) | Merged-mined multi-algo PoW | Fair launch 2 Jan 2027",
+      "at": "2026-12-16T23:22:06+00:00"
     }
   },
   "notified_keys": [
@@ -606,6 +611,7 @@
     "c:trapcoin|trap",
     "c:ulvantis|ulv",
     "c:v4|btcn2",
+    "c:veinium|vnm",
     "c:vidi|vidi",
     "c:zironet|zrn",
     "t:8tc sha 256 merged with bch 30s blocks no premine",
@@ -688,6 +694,7 @@
     "t:tosus the first fair launch chain built for the post quantum era",
     "t:trapcoin trap randomx cpu mining fair launch no premine",
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
+    "t:veinium vnm merged mined multi algo pow fair launch 2 jan 2027",
     "t:vidi vidi gpu mining real ai inference verified 0 premine dec 17",
     "t:xcl project xcl scrypt pow 1 min 0 fee 50 bonus open books",
     "t:z0 private by default post quantum zk proofs pow pos finality",
