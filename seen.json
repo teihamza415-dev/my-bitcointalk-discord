@@ -203,9 +203,10 @@
     5602987,
     5603001,
     5603006,
-    5603007
+    5603007,
+    5603029
   ],
-  "max_topic_id": 5603007,
+  "max_topic_id": 5603029,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -530,6 +531,10 @@
     "5603007": {
       "title": "[COIN] Coin — RandomX v2 | CPU Mining | Unofficial Community Discussion",
       "at": "2026-12-15T21:05:04+00:00"
+    },
+    "5603029": {
+      "title": "[ANN] Tachyon Coin (TCH) | PoW layer 1 | No premine | Mainnet live",
+      "at": "2026-12-16T01:50:27+00:00"
     }
   },
   "notified_keys": [
@@ -546,6 +551,7 @@
     "c:coin|hatch",
     "c:coin|shame",
     "c:coin|shbc",
+    "c:coin|tch",
     "c:eonproof|eproof",
     "c:feardc|fdcx",
     "c:fenixon|fnx",
@@ -654,6 +660,7 @@
     "t:shamecoin new concept coin tester and commited welcome",
     "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
     "t:swanomaly swnm mining simulating black swans testnet live",
+    "t:tachyon coin tch pow layer 1 no premine mainnet live",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:tenrai trai hybrid pow pos quantum secure 50 100 bps zk",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
