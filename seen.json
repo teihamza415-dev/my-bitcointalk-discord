@@ -207,9 +207,10 @@
     5603029,
     5603064,
     5603134,
-    5603149
+    5603149,
+    5603155
   ],
-  "max_topic_id": 5603149,
+  "max_topic_id": 5603155,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -542,6 +543,10 @@
     "5603149": {
       "title": "[ANN] SwiftMonero — Open-source Monero wallet | v0.2.13",
       "at": "2026-12-16T21:36:43+00:00"
+    },
+    "5603155": {
+      "title": "[ANN] Crypternis (CRPN) | Quantum-safe PoS | ML-DSA-87 | Testnet v2 | No ICO",
+      "at": "2026-12-16T22:22:06+00:00"
     }
   },
   "notified_keys": [
@@ -559,6 +564,7 @@
     "c:coin|shame",
     "c:coin|shbc",
     "c:coin|tch",
+    "c:crypternis|crpn",
     "c:eonproof|eproof",
     "c:feardc|fdcx",
     "c:fenixon|fnx",
@@ -618,6 +624,7 @@
     "t:coin coin randomx v2 cpu mining unofficial community discussion",
     "t:crim coin crim new 4 algorithm asic coin first release",
     "t:crn cairn pow with mandatory post quantum signatures ml dsa 65 and a",
+    "t:crypternis crpn quantum safe pos ml dsa 87 testnet v2 no ico",
     "t:depan decentralized payment network proof of use",
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
