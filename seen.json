@@ -210,9 +210,10 @@
     5603149,
     5603155,
     5603159,
-    5603171
+    5603171,
+    5603172
   ],
-  "max_topic_id": 5603171,
+  "max_topic_id": 5603172,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -557,6 +558,10 @@
     "5603171": {
       "title": "Trade TachyonCoin (TCH) NOW",
       "at": "2026-12-17T03:52:41+00:00"
+    },
+    "5603172": {
+      "title": "[ANN] Lataris (LTR) | Post-quantum signatures | RandomX CPU mining | 1-min blocks | No premine | MIT",
+      "at": "2026-12-17T04:22:41+00:00"
     }
   },
   "notified_keys": [
@@ -584,6 +589,7 @@
     "c:korsis|krss",
     "c:kovium|kov",
     "c:kryvon|krvn",
+    "c:lataris|ltr",
     "c:latens|ltns",
     "c:litoreum|ltrm",
     "c:lousbud|lbud",
@@ -651,6 +657,7 @@
     "t:kryvon krvn world s most lightweight post quantum chain",
     "t:kunoda pow ghostrider smartnodes 120s block 500k collateral",
     "t:kynthra quantum safe e cash paper",
+    "t:lataris ltr post quantum signatures randomx cpu mining 1 min blocks no premine mit",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
