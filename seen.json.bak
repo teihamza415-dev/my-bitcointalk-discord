@@ -209,9 +209,10 @@
     5603134,
     5603149,
     5603155,
-    5603159
+    5603159,
+    5603171
   ],
-  "max_topic_id": 5603159,
+  "max_topic_id": 5603171,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -552,6 +553,10 @@
     "5603159": {
       "title": "[ANN] Veinium (VNM) | Merged-mined multi-algo PoW | Fair launch 2 Jan 2027",
       "at": "2026-12-16T23:22:06+00:00"
+    },
+    "5603171": {
+      "title": "Trade TachyonCoin (TCH) NOW",
+      "at": "2026-12-17T03:52:41+00:00"
     }
   },
   "notified_keys": [
@@ -606,6 +611,7 @@
     "c:sealnet|slnt",
     "c:siworld|sip",
     "c:swanomaly|swnm",
+    "c:tachyoncoin|tch",
     "c:tecnocoin|tec",
     "c:tenrai|trai",
     "c:trapcoin|trap",
@@ -692,6 +698,7 @@
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
     "t:tosus the first fair launch chain built for the post quantum era",
+    "t:trade tachyoncoin tch now",
     "t:trapcoin trap randomx cpu mining fair launch no premine",
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
     "t:veinium vnm merged mined multi algo pow fair launch 2 jan 2027",
