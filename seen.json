@@ -213,9 +213,10 @@
     5603171,
     5603172,
     5603212,
-    5603221
+    5603221,
+    5603227
   ],
-  "max_topic_id": 5603221,
+  "max_topic_id": 5603227,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -568,6 +569,10 @@
     "5603212": {
       "title": "[ANN][T0 TESTNET] Rime | Quantum-Resistant PoW UTXO Chain in Rust | RandomX | Ze",
       "at": "2026-12-17T14:08:25+00:00"
+    },
+    "5603227": {
+      "title": "[PRE-ANN] Sovareon (SVAE) | SHA-256d | ASERT | SLE-10 | Planned Fair Launch",
+      "at": "2026-12-17T16:53:25+00:00"
     }
   },
   "notified_keys": [
@@ -622,6 +627,7 @@
     "c:riecoin|ric",
     "c:sealnet|slnt",
     "c:siworld|sip",
+    "c:sovareon|svae",
     "c:swanomaly|swnm",
     "c:tachyoncoin|tch",
     "c:tecnocoin|tec",
@@ -698,6 +704,7 @@
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
+    "t:sovareon svae sha 256d asert sle 10 planned fair launch",
     "t:swanomaly swnm mining simulating black swans testnet live",
     "t:swiftmonero open source monero wallet v0 2 13",
     "t:t0 testnet rime quantum resistant pow utxo chain in rust randomx ze",
