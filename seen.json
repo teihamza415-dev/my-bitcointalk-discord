@@ -214,9 +214,11 @@
     5603172,
     5603212,
     5603221,
-    5603227
+    5603227,
+    5603230,
+    5603233
   ],
-  "max_topic_id": 5603227,
+  "max_topic_id": 5603233,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -573,6 +575,14 @@
     "5603227": {
       "title": "[PRE-ANN] Sovareon (SVAE) | SHA-256d | ASERT | SLE-10 | Planned Fair Launch",
       "at": "2026-12-17T16:53:25+00:00"
+    },
+    "5603230": {
+      "title": "[ANN][RVC] RevoCoin - independent SHA-256d PoW, no premine, live relay",
+      "at": "2026-12-17T17:38:25+00:00"
+    },
+    "5603233": {
+      "title": "[ANN][VRX] Vorundex | KawPow GPU | 80 VRX every 45s | 100% miner payout",
+      "at": "2026-12-17T17:38:25+00:00"
     }
   },
   "notified_keys": [
@@ -624,6 +634,7 @@
     "c:quring|qur",
     "c:qutherchain|qth",
     "c:reedcom|rdm",
+    "c:revocoin|rvc",
     "c:riecoin|ric",
     "c:sealnet|slnt",
     "c:siworld|sip",
@@ -637,6 +648,7 @@
     "c:v4|btcn2",
     "c:veinium|vnm",
     "c:vidi|vidi",
+    "c:vorundex|vrx",
     "c:zironet|zrn",
     "t:8tc sha 256 merged with bch 30s blocks no premine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
@@ -700,6 +712,7 @@
     "t:qur quring 0 premine pow dual post quantum sigs pioneers wanted",
     "t:reedcom rdm pure sha 256 proof of work solo pools web wallet fau",
     "t:ric riecoin reborn riecoin core 2612 rieminer 2612 cpu mining",
+    "t:rvc revocoin independent sha 256d pow no premine live relay",
     "t:sealnet slnt fair launch kawpow gpu pow native utxo assets sealgold",
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
@@ -724,6 +737,7 @@
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
     "t:veinium vnm merged mined multi algo pow fair launch 2 jan 2027",
     "t:vidi vidi gpu mining real ai inference verified 0 premine dec 17",
+    "t:vrx vorundex kawpow gpu 80 vrx every 45s 100 miner payout",
     "t:xcl project xcl scrypt pow 1 min 0 fee 50 bonus open books",
     "t:z0 private by default post quantum zk proofs pow pos finality",
     "t:zironet zrn new coin experiment proof of online poo post quantum"
