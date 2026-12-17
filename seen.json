@@ -217,9 +217,10 @@
     5603227,
     5603230,
     5603233,
-    5603236
+    5603236,
+    5603244
   ],
-  "max_topic_id": 5603236,
+  "max_topic_id": 5603244,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -588,6 +589,10 @@
     "5603236": {
       "title": "[ANN] Starling Coin (SBIRD) - SHA-256, no premine, launch 17 Dec 20:00 UTC",
       "at": "2026-12-17T18:53:25+00:00"
+    },
+    "5603244": {
+      "title": "[ANN] Agent Coin (AGC) - CPU-mineable PoW chain for AI agents | one-command mine",
+      "at": "2026-12-17T21:24:06+00:00"
     }
   },
   "notified_keys": [
@@ -599,6 +604,7 @@
     "c:cairn|crn",
     "c:camo|camo",
     "c:chain|lrb",
+    "c:coin|agc",
     "c:coin|coin",
     "c:coin|crim",
     "c:coin|hatch",
@@ -657,6 +663,7 @@
     "c:vorundex|vrx",
     "c:zironet|zrn",
     "t:8tc sha 256 merged with bch 30s blocks no premine",
+    "t:agent coin agc cpu mineable pow chain for ai agents one command mine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:artcoin proof of work where every block is also a piece of art",
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
