@@ -219,9 +219,10 @@
     5603233,
     5603236,
     5603244,
-    5603259
+    5603259,
+    5603269
   ],
-  "max_topic_id": 5603259,
+  "max_topic_id": 5603269,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -598,6 +599,10 @@
     "5603259": {
       "title": "KorshLab",
       "at": "2026-12-18T02:54:36+00:00"
+    },
+    "5603269": {
+      "title": "Umbra Project | Hide in Plain Sight | VPN | Post Q  Encryption | ZK Proofs",
+      "at": "2026-12-18T07:40:34+00:00"
     }
   },
   "notified_keys": [
@@ -755,6 +760,7 @@
     "t:trade tachyoncoin tch now",
     "t:trapcoin trap randomx cpu mining fair launch no premine",
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
+    "t:umbra project hide in plain sight vpn post q encryption zk proofs",
     "t:veinium vnm merged mined multi algo pow fair launch 2 jan 2027",
     "t:vidi vidi gpu mining real ai inference verified 0 premine dec 17",
     "t:vrx vorundex kawpow gpu 80 vrx every 45s 100 miner payout",
