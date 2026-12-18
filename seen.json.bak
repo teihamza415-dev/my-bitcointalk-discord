@@ -220,9 +220,10 @@
     5603236,
     5603244,
     5603259,
-    5603269
+    5603269,
+    5603290
   ],
-  "max_topic_id": 5603269,
+  "max_topic_id": 5603290,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -603,6 +604,10 @@
     "5603269": {
       "title": "Umbra Project | Hide in Plain Sight | VPN | Post Q  Encryption | ZK Proofs",
       "at": "2026-12-18T07:40:34+00:00"
+    },
+    "5603290": {
+      "title": "An Electric Cash The Non-Rewritable",
+      "at": "2026-12-18T13:56:03+00:00"
     }
   },
   "notified_keys": [
@@ -675,6 +680,7 @@
     "t:8tc sha 256 merged with bch 30s blocks no premine",
     "t:agent coin agc cpu mineable pow chain for ai agents one command mine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
+    "t:an electric cash the non rewritable",
     "t:artcoin proof of work where every block is also a piece of art",
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
