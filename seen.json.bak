@@ -221,9 +221,10 @@
     5603244,
     5603259,
     5603269,
-    5603290
+    5603290,
+    5603315
   ],
-  "max_topic_id": 5603290,
+  "max_topic_id": 5603315,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -608,9 +609,14 @@
     "5603290": {
       "title": "An Electric Cash The Non-Rewritable",
       "at": "2026-12-18T13:56:03+00:00"
+    },
+    "5603315": {
+      "title": "[ANN][TIME] AFK — TimeCoin | Zero-Backend P2P Blockchain & Proof-of-AFK",
+      "at": "2026-12-18T17:26:41+00:00"
     }
   },
   "notified_keys": [
+    "c:afk|time",
     "c:amagi|amg",
     "c:ann|plnm",
     "c:bitcoin|btc03",
@@ -762,6 +768,7 @@
     "t:testnet rillvector can three observers verify the same two blocks",
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
+    "t:time afk timecoin zero backend p2p blockchain proof of afk",
     "t:tosus the first fair launch chain built for the post quantum era",
     "t:trade tachyoncoin tch now",
     "t:trapcoin trap randomx cpu mining fair launch no premine",
