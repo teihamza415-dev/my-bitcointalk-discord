@@ -222,9 +222,10 @@
     5603259,
     5603269,
     5603290,
-    5603315
+    5603315,
+    5603344
   ],
-  "max_topic_id": 5603315,
+  "max_topic_id": 5603344,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -613,6 +614,10 @@
     "5603315": {
       "title": "[ANN][TIME] AFK — TimeCoin | Zero-Backend P2P Blockchain & Proof-of-AFK",
       "at": "2026-12-18T17:26:41+00:00"
+    },
+    "5603344": {
+      "title": "Jeva — a native coin mined by presence on your phone, post-quantum signatu",
+      "at": "2026-12-18T21:57:28+00:00"
     }
   },
   "notified_keys": [
@@ -709,6 +714,7 @@
     "t:fnx fenixon sha 256 pow bitcoin core v31 0 fee pool polygon wfnx",
     "t:grao gr o fair launch no premine mineable token on base",
     "t:havenite havn kawpow fair launch jan 9 2027 18 00 utc no premine",
+    "t:jeva a native coin mined by presence on your phone post quantum signatu",
     "t:kaos kaos a post quantum electronic cash",
     "t:korshlab",
     "t:kovium kov post quantum signatures reversible transfers pow",
