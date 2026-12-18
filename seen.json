@@ -218,9 +218,10 @@
     5603230,
     5603233,
     5603236,
-    5603244
+    5603244,
+    5603259
   ],
-  "max_topic_id": 5603244,
+  "max_topic_id": 5603259,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -593,6 +594,10 @@
     "5603244": {
       "title": "[ANN] Agent Coin (AGC) - CPU-mineable PoW chain for AI agents | one-command mine",
       "at": "2026-12-17T21:24:06+00:00"
+    },
+    "5603259": {
+      "title": "KorshLab",
+      "at": "2026-12-18T02:54:36+00:00"
     }
   },
   "notified_keys": [
@@ -688,6 +693,7 @@
     "t:grao gr o fair launch no premine mineable token on base",
     "t:havenite havn kawpow fair launch jan 9 2027 18 00 utc no premine",
     "t:kaos kaos a post quantum electronic cash",
+    "t:korshlab",
     "t:kovium kov post quantum signatures reversible transfers pow",
     "t:krss korsis post quantum pow 0 premine btc 979 988 fair launch",
     "t:kryptos",
