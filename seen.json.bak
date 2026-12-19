@@ -225,9 +225,10 @@
     5603315,
     5603344,
     5603355,
-    5603357
+    5603357,
+    5603368
   ],
-  "max_topic_id": 5603357,
+  "max_topic_id": 5603368,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -620,12 +621,17 @@
     "5603344": {
       "title": "Jeva — a native coin mined by presence on your phone, post-quantum signatu",
       "at": "2026-12-18T21:57:28+00:00"
+    },
+    "5603368": {
+      "title": "[ANN][BMC] Bimbo Chain — Independent Non-EVM Layer 1 | OpenCL GPU/CPU PoW",
+      "at": "2026-12-19T08:28:27+00:00"
     }
   },
   "notified_keys": [
     "c:afk|time",
     "c:amagi|amg",
     "c:ann|plnm",
+    "c:bimbo|bmc",
     "c:bitcoin|btc03",
     "c:blokun|blun",
     "c:btc|btcn2",
@@ -700,6 +706,7 @@
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
     "t:bitcoin qnics bqn quantum proof bitcoin ml dsa randomx cpu",
     "t:blokun blun post quantum browser mined no premine mainnet opens dec 11 2026 03 01 utc",
+    "t:bmc bimbo chain independent non evm layer 1 opencl gpu cpu pow",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
     "t:btcn2 btc native2 rebooting the spirit of bitcoin 2009 core v4 2 3",
     "t:btcn2 v4 2 0 a new chapter not a new genesis",
