@@ -230,9 +230,10 @@
     5603446,
     5603487,
     5603491,
-    5603494
+    5603494,
+    5603532
   ],
-  "max_topic_id": 5603494,
+  "max_topic_id": 5603532,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -641,6 +642,10 @@
     "5603494": {
       "title": "[ANN] BI3LYX (BI3) | yespower CPU mining | post-quantum ML-DSA | 21M | no ICO",
       "at": "2026-12-20T10:31:15+00:00"
+    },
+    "5603532": {
+      "title": "[ANN] Kryptidara (KDR) v1.0.0  Go RandomX (rx/0) Layer-1 + GUI Vault/Forge + kd",
+      "at": "2026-12-20T16:47:08+00:00"
     }
   },
   "notified_keys": [
@@ -673,6 +678,7 @@
     "c:kaos|kaos",
     "c:korsis|krss",
     "c:kovium|kov",
+    "c:kryptidara|kdr",
     "c:kryvon|krvn",
     "c:lataris|ltr",
     "c:latens|ltns",
@@ -749,6 +755,7 @@
     "t:korshlab",
     "t:kovium kov post quantum signatures reversible transfers pow",
     "t:krss korsis post quantum pow 0 premine btc 979 988 fair launch",
+    "t:kryptidara kdr v1 0 0 go randomx rx 0 layer 1 gui vault forge kd",
     "t:kryptos",
     "t:kryvon krvn world s most lightweight post quantum chain",
     "t:kunoda pow ghostrider smartnodes 120s block 500k collateral",
