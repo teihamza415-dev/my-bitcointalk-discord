@@ -231,9 +231,10 @@
     5603487,
     5603491,
     5603494,
-    5603532
+    5603532,
+    5603540
   ],
-  "max_topic_id": 5603532,
+  "max_topic_id": 5603540,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -646,6 +647,10 @@
     "5603532": {
       "title": "[ANN] Kryptidara (KDR) v1.0.0  Go RandomX (rx/0) Layer-1 + GUI Vault/Forge + kd",
       "at": "2026-12-20T16:47:08+00:00"
+    },
+    "5603540": {
+      "title": "[ANN] BTCQ | Bitcoin Core fork with post-quantum ML-DSA signatures from block 0",
+      "at": "2026-12-20T19:02:08+00:00"
     }
   },
   "notified_keys": [
@@ -736,6 +741,7 @@
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
     "t:btcn2 btc native2 rebooting the spirit of bitcoin 2009 core v4 2 3",
     "t:btcn2 v4 2 0 a new chapter not a new genesis",
+    "t:btcq bitcoin core fork with post quantum ml dsa signatures from block 0",
     "t:btcq post quantum bitcoin core fork testnet live no premine",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:coin coin randomx v2 cpu mining unofficial community discussion",
