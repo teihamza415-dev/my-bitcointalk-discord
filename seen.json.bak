@@ -228,9 +228,10 @@
     5603357,
     5603368,
     5603446,
-    5603487
+    5603487,
+    5603491
   ],
-  "max_topic_id": 5603487,
+  "max_topic_id": 5603491,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -631,6 +632,10 @@
     "5603487": {
       "title": "[ANN][MDL] Mordelis — KawPow GPU Coin | 150 MDL / 2 min | No Premine",
       "at": "2026-12-20T08:45:45+00:00"
+    },
+    "5603491": {
+      "title": "[ANN] FIZZY (FZY) | CPU-only RandomX + FIZZYHASH | No premine | 2% dev fee",
+      "at": "2026-12-20T09:45:45+00:00"
     }
   },
   "notified_keys": [
@@ -656,6 +661,7 @@
     "c:eonproof|eproof",
     "c:feardc|fdcx",
     "c:fenixon|fnx",
+    "c:fizzy|fzy",
     "c:frostbit|fb",
     "c:havenite|havn",
     "c:kaos|kaos",
@@ -727,6 +733,7 @@
     "t:electrum flux independent flux wallet",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
     "t:fdcx feardc fair launch gpu proof of work no premine no dev tax",
+    "t:fizzy fzy cpu only randomx fizzyhash no premine 2 dev fee",
     "t:fnx fenixon sha 256 pow bitcoin core v31 0 fee pool polygon wfnx",
     "t:grao gr o fair launch no premine mineable token on base",
     "t:havenite havn kawpow fair launch jan 9 2027 18 00 utc no premine",
