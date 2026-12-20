@@ -227,9 +227,10 @@
     5603355,
     5603357,
     5603368,
-    5603446
+    5603446,
+    5603487
   ],
-  "max_topic_id": 5603446,
+  "max_topic_id": 5603487,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -626,6 +627,10 @@
     "5603368": {
       "title": "[ANN][BMC] Bimbo Chain — Independent Non-EVM Layer 1 | OpenCL GPU/CPU PoW",
       "at": "2026-12-19T08:28:27+00:00"
+    },
+    "5603487": {
+      "title": "[ANN][MDL] Mordelis — KawPow GPU Coin | 150 MDL / 2 min | No Premine",
+      "at": "2026-12-20T08:45:45+00:00"
     }
   },
   "notified_keys": [
@@ -662,6 +667,7 @@
     "c:litoreum|ltrm",
     "c:lousbud|lbud",
     "c:miners|neb",
+    "c:mordelis|mdl",
     "c:native2|btcn2",
     "c:nember|nemb",
     "c:network|qsd",
@@ -739,6 +745,7 @@
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
     "t:ltrm cto litoreum community takeover ghostrider cpu gpu active p",
     "t:mastercoin is back and we are asking you to try to break it",
+    "t:mdl mordelis kawpow gpu coin 150 mdl 2 min no premine",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
     "t:nember nemb gpu mining for old cards no premine mainnet live",
