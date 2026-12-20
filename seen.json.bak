@@ -229,9 +229,10 @@
     5603368,
     5603446,
     5603487,
-    5603491
+    5603491,
+    5603494
   ],
-  "max_topic_id": 5603491,
+  "max_topic_id": 5603494,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -636,12 +637,17 @@
     "5603491": {
       "title": "[ANN] FIZZY (FZY) | CPU-only RandomX + FIZZYHASH | No premine | 2% dev fee",
       "at": "2026-12-20T09:45:45+00:00"
+    },
+    "5603494": {
+      "title": "[ANN] BI3LYX (BI3) | yespower CPU mining | post-quantum ML-DSA | 21M | no ICO",
+      "at": "2026-12-20T10:31:15+00:00"
     }
   },
   "notified_keys": [
     "c:afk|time",
     "c:amagi|amg",
     "c:ann|plnm",
+    "c:bi3lyx|bi3",
     "c:bimbo|bmc",
     "c:bitcoin|btc03",
     "c:blokun|blun",
@@ -716,6 +722,7 @@
     "t:artcoin proof of work where every block is also a piece of art",
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
+    "t:bi3lyx bi3 yespower cpu mining post quantum ml dsa 21m no ico",
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
     "t:bitcoin qnics bqn quantum proof bitcoin ml dsa randomx cpu",
     "t:blokun blun post quantum browser mined no premine mainnet opens dec 11 2026 03 01 utc",
