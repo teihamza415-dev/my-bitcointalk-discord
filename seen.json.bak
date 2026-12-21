@@ -235,9 +235,10 @@
     5603540,
     5603551,
     5603575,
-    5603589
+    5603589,
+    5603612
   ],
-  "max_topic_id": 5603589,
+  "max_topic_id": 5603612,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -658,6 +659,10 @@
     "5603575": {
       "title": "[PRE-ANN] VEZRAQUN (QZV) | Dual Post-Quantum Security | QCA | GPU PoW | Fair Lau",
       "at": "2026-12-21T05:33:07+00:00"
+    },
+    "5603612": {
+      "title": "[ANN][TESTNET] NeuralBlock (NEU) | PoW where every hash trains an AI model",
+      "at": "2026-12-21T12:03:41+00:00"
     }
   },
   "notified_keys": [
@@ -701,6 +706,7 @@
     "c:native2|btcn2",
     "c:nember|nemb",
     "c:network|qsd",
+    "c:neuralblock|neu",
     "c:novarion|nvr",
     "c:parallax|plx",
     "c:pcoin|pcn",
@@ -821,6 +827,7 @@
     "t:tenrai trai hybrid pow pos quantum secure 50 100 bps zk",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet nau new gold cpu mined 21m supply no premine",
+    "t:testnet neuralblock neu pow where every hash trains an ai model",
     "t:testnet pow averachain mine alongside bitcoin genesis miners wanted",
     "t:testnet pqchain pqc pure rust post quantum pow l1 ml dsa 65 slh ds",
     "t:testnet rillvector can three observers verify the same two blocks",
