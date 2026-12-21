@@ -237,9 +237,10 @@
     5603575,
     5603589,
     5603612,
-    5603614
+    5603614,
+    5603629
   ],
-  "max_topic_id": 5603614,
+  "max_topic_id": 5603629,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -668,6 +669,10 @@
     "5603614": {
       "title": "[Private test] RTNC — seeking unpaid Windows 11 testers",
       "at": "2026-12-21T12:18:41+00:00"
+    },
+    "5603629": {
+      "title": "[ANN] Lattice (LATT) | int8 GEMM GPU PoW, Pearl fork | No premine | Launch Jan 2",
+      "at": "2026-12-21T14:34:31+00:00"
     }
   },
   "notified_keys": [
@@ -704,6 +709,7 @@
     "c:kryvon|krvn",
     "c:lataris|ltr",
     "c:latens|ltns",
+    "c:lattice|latt",
     "c:litoreum|ltrm",
     "c:lousbud|lbud",
     "c:miners|neb",
@@ -787,6 +793,7 @@
     "t:kynthra quantum safe e cash paper",
     "t:lataris ltr post quantum signatures randomx cpu mining 1 min blocks no premine mit",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
+    "t:lattice latt int8 gemm gpu pow pearl fork no premine launch jan 2",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
     "t:ltrm cto litoreum community takeover ghostrider cpu gpu active p",
