@@ -236,9 +236,10 @@
     5603551,
     5603575,
     5603589,
-    5603612
+    5603612,
+    5603614
   ],
-  "max_topic_id": 5603612,
+  "max_topic_id": 5603614,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -663,6 +664,10 @@
     "5603612": {
       "title": "[ANN][TESTNET] NeuralBlock (NEU) | PoW where every hash trains an AI model",
       "at": "2026-12-21T12:03:41+00:00"
+    },
+    "5603614": {
+      "title": "[Private test] RTNC — seeking unpaid Windows 11 testers",
+      "at": "2026-12-21T12:18:41+00:00"
     }
   },
   "notified_keys": [
@@ -800,6 +805,7 @@
     "t:pow altbase network mainnet launch altb altcs",
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
+    "t:private test rtnc seeking unpaid windows 11 testers",
     "t:project lode extending proof of work at the protocol level kawpow",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
     "t:qased network qsd post quantum l1 bonding curve launch 12 dec 2026",
