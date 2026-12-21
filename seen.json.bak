@@ -233,9 +233,10 @@
     5603494,
     5603532,
     5603540,
-    5603551
+    5603551,
+    5603575
   ],
-  "max_topic_id": 5603551,
+  "max_topic_id": 5603575,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -652,6 +653,10 @@
     "5603540": {
       "title": "[ANN] BTCQ | Bitcoin Core fork with post-quantum ML-DSA signatures from block 0",
       "at": "2026-12-20T19:02:08+00:00"
+    },
+    "5603575": {
+      "title": "[PRE-ANN] VEZRAQUN (QZV) | Dual Post-Quantum Security | QCA | GPU PoW | Fair Lau",
+      "at": "2026-12-21T05:33:07+00:00"
     }
   },
   "notified_keys": [
@@ -724,6 +729,7 @@
     "c:ulvantis|ulv",
     "c:v4|btcn2",
     "c:veinium|vnm",
+    "c:vezraqun|qzv",
     "c:vidi|vidi",
     "c:vorundex|vrx",
     "c:zironet|zrn",
@@ -826,6 +832,7 @@
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
     "t:umbra project hide in plain sight vpn post q encryption zk proofs",
     "t:veinium vnm merged mined multi algo pow fair launch 2 jan 2027",
+    "t:vezraqun qzv dual post quantum security qca gpu pow fair lau",
     "t:vidi vidi gpu mining real ai inference verified 0 premine dec 17",
     "t:vrx vorundex kawpow gpu 80 vrx every 45s 100 miner payout",
     "t:xcl project xcl scrypt pow 1 min 0 fee 50 bonus open books",
