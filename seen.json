@@ -240,9 +240,10 @@
     5603614,
     5603629,
     5603661,
-    5603687
+    5603687,
+    5603692
   ],
-  "max_topic_id": 5603687,
+  "max_topic_id": 5603692,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -679,6 +680,10 @@
     "5603687": {
       "title": "[ANN][CANARY][PoW] Post-Quantum Lattice PoW | 4-Scheme Ladder | No Premine",
       "at": "2026-12-22T02:35:36+00:00"
+    },
+    "5603692": {
+      "title": "[ANN][TESTNET] BitTruss (TRSS): CPU-mined, quantum-safe, public testnet",
+      "at": "2026-12-22T05:06:27+00:00"
     }
   },
   "notified_keys": [
@@ -688,6 +693,7 @@
     "c:bi3lyx|bi3",
     "c:bimbo|bmc",
     "c:bitcoin|btc03",
+    "c:bittruss|trss",
     "c:blokun|blun",
     "c:btc|btcn2",
     "c:cairn|crn",
@@ -846,6 +852,7 @@
     "t:tachyon coin tch pow layer 1 no premine mainnet live",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:tenrai trai hybrid pow pos quantum secure 50 100 bps zk",
+    "t:testnet bittruss trss cpu mined quantum safe public testnet",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet nau new gold cpu mined 21m supply no premine",
     "t:testnet neuralblock neu pow where every hash trains an ai model",
