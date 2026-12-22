@@ -239,9 +239,10 @@
     5603612,
     5603614,
     5603629,
-    5603661
+    5603661,
+    5603687
   ],
-  "max_topic_id": 5603661,
+  "max_topic_id": 5603687,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -674,6 +675,10 @@
     "5603629": {
       "title": "[ANN] Lattice (LATT) | int8 GEMM GPU PoW, Pearl fork | No premine | Launch Jan 2",
       "at": "2026-12-21T14:34:31+00:00"
+    },
+    "5603687": {
+      "title": "[ANN][CANARY][PoW] Post-Quantum Lattice PoW | 4-Scheme Ladder | No Premine",
+      "at": "2026-12-22T02:35:36+00:00"
     }
   },
   "notified_keys": [
@@ -723,6 +728,7 @@
     "c:parallax|plx",
     "c:pcoin|pcn",
     "c:pocket|bblu",
+    "c:post|canary",
     "c:powmachina|powm",
     "c:pqchain|pqc",
     "c:project|xcl",
@@ -770,6 +776,7 @@
     "t:btcq bitcoin core fork with post quantum ml dsa signatures from block 0",
     "t:btcq post quantum bitcoin core fork testnet live no premine",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
+    "t:canary pow post quantum lattice pow 4 scheme ladder no premine",
     "t:coin coin randomx v2 cpu mining unofficial community discussion",
     "t:crim coin crim new 4 algorithm asic coin first release",
     "t:crn cairn pow with mandatory post quantum signatures ml dsa 65 and a",
