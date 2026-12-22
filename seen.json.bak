@@ -245,9 +245,10 @@
     5603692,
     5603738,
     5603767,
-    5603786
+    5603786,
+    5603788
   ],
-  "max_topic_id": 5603786,
+  "max_topic_id": 5603788,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -704,11 +705,16 @@
     "5603786": {
       "title": "[ANN] LinkLooot (LLTC) | EVM-Compatible RandomX PoW Blockchain | CEX, DEX",
       "at": "2026-12-22T23:23:58+00:00"
+    },
+    "5603788": {
+      "title": "[ANN] (ARMX) ArmaxCore - Layer 1 POW blockchain for ordinary CPU (Armaxhash)",
+      "at": "2026-12-22T23:38:59+00:00"
     }
   },
   "notified_keys": [
     "c:afk|time",
     "c:amagi|amg",
+    "c:ann|armx",
     "c:ann|plnm",
     "c:bi3lyx|bi3",
     "c:bimbo|bmc",
@@ -791,6 +797,7 @@
     "t:agent coin agc cpu mineable pow chain for ai agents one command mine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:an electric cash the non rewritable",
+    "t:armx armaxcore layer 1 pow blockchain for ordinary cpu armaxhash",
     "t:artcoin proof of work where every block is also a piece of art",
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
