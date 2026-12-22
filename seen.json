@@ -242,9 +242,10 @@
     5603643,
     5603661,
     5603687,
-    5603692
+    5603692,
+    5603738
   ],
-  "max_topic_id": 5603692,
+  "max_topic_id": 5603738,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -689,6 +690,10 @@
     "5603643": {
       "title": "[ANN] BLOC NERO (BCN) — RandomX (rx/0) Privacy PoW + Official Pool & Explorer",
       "at": "2026-12-22T09:06:27+00:00"
+    },
+    "5603738": {
+      "title": "[ANN] Quantum Cash (QTMC) - post-quantum signatures (ML-DSA-65), SHA3-256 PoW, Rust",
+      "at": "2026-12-22T12:07:39+00:00"
     }
   },
   "notified_keys": [
@@ -703,6 +708,7 @@
     "c:btc|btcn2",
     "c:cairn|crn",
     "c:camo|camo",
+    "c:cash|qtmc",
     "c:chain|lrb",
     "c:coin|agc",
     "c:coin|coin",
@@ -841,6 +847,7 @@
     "t:qrrn quorrin kawpow gpu coin no premine no dev fee",
     "t:qrystal pqrgb 21 000 quantum resistant rgb21 crystals on bitcoin whi",
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
+    "t:quantum cash qtmc post quantum signatures ml dsa 65 sha3 256 pow rust",
     "t:qubitcent qbct seeking independent testnet operators and reviewers",
     "t:quidcoin qdc experimental post quantum pow coin",
     "t:qur quring 0 premine pow dual post quantum sigs pioneers wanted",
