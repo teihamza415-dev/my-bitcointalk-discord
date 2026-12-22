@@ -239,6 +239,7 @@
     5603612,
     5603614,
     5603629,
+    5603643,
     5603661,
     5603687,
     5603692
@@ -684,6 +685,10 @@
     "5603692": {
       "title": "[ANN][TESTNET] BitTruss (TRSS): CPU-mined, quantum-safe, public testnet",
       "at": "2026-12-22T05:06:27+00:00"
+    },
+    "5603643": {
+      "title": "[ANN] BLOC NERO (BCN) — RandomX (rx/0) Privacy PoW + Official Pool & Explorer",
+      "at": "2026-12-22T09:06:27+00:00"
     }
   },
   "notified_keys": [
@@ -728,6 +733,7 @@
     "c:mordelis|mdl",
     "c:native2|btcn2",
     "c:nember|nemb",
+    "c:nero|bcn",
     "c:network|qsd",
     "c:neuralblock|neu",
     "c:novarion|nvr",
@@ -774,6 +780,7 @@
     "t:bi3lyx bi3 yespower cpu mining post quantum ml dsa 21m no ico",
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
     "t:bitcoin qnics bqn quantum proof bitcoin ml dsa randomx cpu",
+    "t:bloc nero bcn randomx rx 0 privacy pow official pool explorer",
     "t:blokun blun post quantum browser mined no premine mainnet opens dec 11 2026 03 01 utc",
     "t:bmc bimbo chain independent non evm layer 1 opencl gpu cpu pow",
     "t:btc native2 btcn2 v4 1 sha 256d randomx tickets source wallet",
