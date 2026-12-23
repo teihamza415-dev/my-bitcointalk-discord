@@ -249,9 +249,10 @@
     5603788,
     5603791,
     5603834,
-    5603864
+    5603864,
+    5603893
   ],
-  "max_topic_id": 5603864,
+  "max_topic_id": 5603893,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -720,6 +721,10 @@
     "5603864": {
       "title": "[ANN] Kubrix (KBRX) - EVM Layer-1 mined with a USB-C Pod, one device one miner",
       "at": "2026-12-23T15:40:58+00:00"
+    },
+    "5603893": {
+      "title": "[ANN][TESTNET] Quantaur (QAU) | Post-quantum from block 0 | RandomX (CPU)",
+      "at": "2026-12-23T19:56:28+00:00"
     }
   },
   "notified_keys": [
@@ -783,6 +788,7 @@
     "c:qnics|bqn",
     "c:qnova|qnv",
     "c:qrystal|pqrgb",
+    "c:quantaur|qau",
     "c:qubitcent|qbct",
     "c:quidcoin|qdc",
     "c:quorrin|qrrn",
@@ -907,6 +913,7 @@
     "t:testnet neuralblock neu pow where every hash trains an ai model",
     "t:testnet pow averachain mine alongside bitcoin genesis miners wanted",
     "t:testnet pqchain pqc pure rust post quantum pow l1 ml dsa 65 slh ds",
+    "t:testnet quantaur qau post quantum from block 0 randomx cpu",
     "t:testnet rillvector can three observers verify the same two blocks",
     "t:testnet siworld sip post quantum private payments native stark pow",
     "t:testnet veylith v0 2 0 alpha pure rust privacy l1",
