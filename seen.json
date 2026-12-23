@@ -251,9 +251,10 @@
     5603834,
     5603864,
     5603893,
-    5603900
+    5603900,
+    5603906
   ],
-  "max_topic_id": 5603900,
+  "max_topic_id": 5603906,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -730,6 +731,10 @@
     "5603900": {
       "title": "[ANN][TESTNET-0] Nulrix (NLRX) | GPU PoW on Tensor Cores | Halo 2 browser wallet",
       "at": "2026-12-23T21:11:27+00:00"
+    },
+    "5603906": {
+      "title": "[ANN][BBC] Blazar Bot Chain - post-quantum ML-DSA-65 PoW L1 in Rust - fair launc",
+      "at": "2026-12-23T22:41:58+00:00"
     }
   },
   "notified_keys": [
@@ -741,6 +746,7 @@
     "c:bimbo|bmc",
     "c:bitcoin|btc03",
     "c:bittruss|trss",
+    "c:blazar|bbc",
     "c:blokun|blun",
     "c:btc|btcn2",
     "c:cairn|crn",
@@ -825,6 +831,7 @@
     "t:armx armaxcore layer 1 pow blockchain for ordinary cpu armaxhash",
     "t:artcoin proof of work where every block is also a piece of art",
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
+    "t:bbc blazar bot chain post quantum ml dsa 65 pow l1 in rust fair launc",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
     "t:bi3lyx bi3 yespower cpu mining post quantum ml dsa 21m no ico",
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
