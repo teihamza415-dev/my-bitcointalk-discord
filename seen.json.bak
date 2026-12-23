@@ -247,9 +247,10 @@
     5603767,
     5603786,
     5603788,
-    5603791
+    5603791,
+    5603834
   ],
-  "max_topic_id": 5603791,
+  "max_topic_id": 5603834,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -710,6 +711,10 @@
     "5603788": {
       "title": "[ANN] (ARMX) ArmaxCore - Layer 1 POW blockchain for ordinary CPU (Armaxhash)",
       "at": "2026-12-22T23:38:59+00:00"
+    },
+    "5603834": {
+      "title": "Live & Mine ($VKH) — Minimalist Fintech Life & Market Simulator",
+      "at": "2026-12-23T11:55:07+00:00"
     }
   },
   "notified_keys": [
@@ -754,6 +759,7 @@
     "c:litoreum|ltrm",
     "c:lousbud|lbud",
     "c:miners|neb",
+    "c:mine|vkh",
     "c:mordelis|mdl",
     "c:native2|btcn2",
     "c:nember|nemb",
@@ -842,6 +848,7 @@
     "t:lattice latt int8 gemm gpu pow pearl fork no premine launch jan 2",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:linklooot lltc evm compatible randomx pow blockchain cex dex",
+    "t:live mine vkh minimalist fintech life market simulator",
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
     "t:ltrm cto litoreum community takeover ghostrider cpu gpu active p",
     "t:mastercoin is back and we are asking you to try to break it",
