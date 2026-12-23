@@ -250,9 +250,10 @@
     5603791,
     5603834,
     5603864,
-    5603893
+    5603893,
+    5603900
   ],
-  "max_topic_id": 5603893,
+  "max_topic_id": 5603900,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -725,6 +726,10 @@
     "5603893": {
       "title": "[ANN][TESTNET] Quantaur (QAU) | Post-quantum from block 0 | RandomX (CPU)",
       "at": "2026-12-23T19:56:28+00:00"
+    },
+    "5603900": {
+      "title": "[ANN][TESTNET-0] Nulrix (NLRX) | GPU PoW on Tensor Cores | Halo 2 browser wallet",
+      "at": "2026-12-23T21:11:27+00:00"
     }
   },
   "notified_keys": [
@@ -778,6 +783,7 @@
     "c:network|qsd",
     "c:neuralblock|neu",
     "c:novarion|nvr",
+    "c:nulrix|nlrx",
     "c:parallax|plx",
     "c:pcoin|pcn",
     "c:pocket|bblu",
@@ -907,6 +913,7 @@
     "t:tachyon coin tch pow layer 1 no premine mainnet live",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:tenrai trai hybrid pow pos quantum secure 50 100 bps zk",
+    "t:testnet 0 nulrix nlrx gpu pow on tensor cores halo 2 browser wallet",
     "t:testnet bittruss trss cpu mined quantum safe public testnet",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet nau new gold cpu mined 21m supply no premine",
