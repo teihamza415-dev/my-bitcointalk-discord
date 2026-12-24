@@ -256,9 +256,11 @@
     5603912,
     5603955,
     5603959,
-    5603977
+    5603977,
+    5603979,
+    5603981
   ],
-  "max_topic_id": 5603977,
+  "max_topic_id": 5603981,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -751,6 +753,10 @@
     "5603977": {
       "title": "[ANN] UMIQO (UMIQ) | APoS | Zero-fee transfers | Ed25519 + ML-DSA-65",
       "at": "2026-12-24T14:58:36+00:00"
+    },
+    "5603979": {
+      "title": "[ANN][TRN] Tarnelis - KawPow GPU Coin | 120 TRN / 75 sec | No Premine",
+      "at": "2026-12-24T15:28:36+00:00"
     }
   },
   "notified_keys": [
@@ -831,6 +837,7 @@
     "c:sovareon|svae",
     "c:swanomaly|swnm",
     "c:tachyoncoin|tch",
+    "c:tarnelis|trn",
     "c:tecnocoin|tec",
     "c:tenrai|trai",
     "c:trapcoin|trap",
@@ -954,6 +961,7 @@
     "t:tosus the first fair launch chain built for the post quantum era",
     "t:trade tachyoncoin tch now",
     "t:trapcoin trap randomx cpu mining fair launch no premine",
+    "t:trn tarnelis kawpow gpu coin 120 trn 75 sec no premine",
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
     "t:umbra project hide in plain sight vpn post q encryption zk proofs",
     "t:umiqo umiq apos zero fee transfers ed25519 ml dsa 65",
