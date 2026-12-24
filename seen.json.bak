@@ -255,9 +255,10 @@
     5603906,
     5603912,
     5603955,
-    5603959
+    5603959,
+    5603977
   ],
-  "max_topic_id": 5603959,
+  "max_topic_id": 5603977,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -746,6 +747,10 @@
     "5603959": {
       "title": "[ANN] CP2K-MACE scientific project with CPU PoW mining",
       "at": "2026-12-24T12:58:03+00:00"
+    },
+    "5603977": {
+      "title": "[ANN] UMIQO (UMIQ) | APoS | Zero-fee transfers | Ed25519 + ML-DSA-65",
+      "at": "2026-12-24T14:58:36+00:00"
     }
   },
   "notified_keys": [
@@ -830,6 +835,7 @@
     "c:tenrai|trai",
     "c:trapcoin|trap",
     "c:ulvantis|ulv",
+    "c:umiqo|umiq",
     "c:v4|btcn2",
     "c:veinium|vnm",
     "c:vezraqun|qzv",
@@ -950,6 +956,7 @@
     "t:trapcoin trap randomx cpu mining fair launch no premine",
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
     "t:umbra project hide in plain sight vpn post q encryption zk proofs",
+    "t:umiqo umiq apos zero fee transfers ed25519 ml dsa 65",
     "t:veinium vnm merged mined multi algo pow fair launch 2 jan 2027",
     "t:veylon blockchain vey post quantum pow ml dsa 65 0 premine",
     "t:vezraqun qzv dual post quantum security qca gpu pow fair lau",
