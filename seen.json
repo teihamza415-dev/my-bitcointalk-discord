@@ -252,9 +252,10 @@
     5603864,
     5603893,
     5603900,
-    5603906
+    5603906,
+    5603912
   ],
-  "max_topic_id": 5603906,
+  "max_topic_id": 5603912,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -735,6 +736,10 @@
     "5603906": {
       "title": "[ANN][BBC] Blazar Bot Chain - post-quantum ML-DSA-65 PoW L1 in Rust - fair launc",
       "at": "2026-12-23T22:41:58+00:00"
+    },
+    "5603912": {
+      "title": "[ANN] Veylon Blockchain (VEY) - post-quantum PoW, ML-DSA-65, 0 premine",
+      "at": "2026-12-24T00:41:58+00:00"
     }
   },
   "notified_keys": [
@@ -747,6 +752,7 @@
     "c:bitcoin|btc03",
     "c:bittruss|trss",
     "c:blazar|bbc",
+    "c:blockchain|vey",
     "c:blokun|blun",
     "c:btc|btcn2",
     "c:cairn|crn",
@@ -938,6 +944,7 @@
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
     "t:umbra project hide in plain sight vpn post q encryption zk proofs",
     "t:veinium vnm merged mined multi algo pow fair launch 2 jan 2027",
+    "t:veylon blockchain vey post quantum pow ml dsa 65 0 premine",
     "t:vezraqun qzv dual post quantum security qca gpu pow fair lau",
     "t:vidi vidi gpu mining real ai inference verified 0 premine dec 17",
     "t:vrx vorundex kawpow gpu 80 vrx every 45s 100 miner payout",
