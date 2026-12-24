@@ -254,9 +254,10 @@
     5603900,
     5603906,
     5603912,
-    5603955
+    5603955,
+    5603959
   ],
-  "max_topic_id": 5603955,
+  "max_topic_id": 5603959,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -741,6 +742,10 @@
     "5603912": {
       "title": "[ANN] Veylon Blockchain (VEY) - post-quantum PoW, ML-DSA-65, 0 premine",
       "at": "2026-12-24T00:41:58+00:00"
+    },
+    "5603959": {
+      "title": "[ANN] CP2K-MACE scientific project with CPU PoW mining",
+      "at": "2026-12-24T12:58:03+00:00"
     }
   },
   "notified_keys": [
@@ -854,6 +859,7 @@
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:canary pow post quantum lattice pow 4 scheme ladder no premine",
     "t:coin coin randomx v2 cpu mining unofficial community discussion",
+    "t:cp2k mace scientific project with cpu pow mining",
     "t:crim coin crim new 4 algorithm asic coin first release",
     "t:crn cairn pow with mandatory post quantum signatures ml dsa 65 and a",
     "t:crypternis crpn quantum safe pos ml dsa 87 testnet v2 no ico",
