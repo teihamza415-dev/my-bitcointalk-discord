@@ -262,9 +262,10 @@
     5604004,
     5604039,
     5604070,
-    5604096
+    5604096,
+    5604101
   ],
-  "max_topic_id": 5604096,
+  "max_topic_id": 5604101,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -769,6 +770,10 @@
     "5604096": {
       "title": "[ANN][OVD][PoW] Orvand - KawPow GPU PoW | 2-Year Halving | No Premine",
       "at": "2026-12-25T16:16:27+00:00"
+    },
+    "5604101": {
+      "title": "PQMoney - quantum-resistant from genesis - RandomX mining",
+      "at": "2026-12-25T17:31:59+00:00"
     }
   },
   "notified_keys": [
@@ -933,6 +938,7 @@
     "t:plnm plenumcore 240 second kawpow chain gpu mining",
     "t:pow altbase network mainnet launch altb altcs",
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
+    "t:pqmoney quantum resistant from genesis randomx mining",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:private test rtnc seeking unpaid windows 11 testers",
     "t:project lode extending proof of work at the protocol level kawpow",
