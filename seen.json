@@ -264,9 +264,10 @@
     5604070,
     5604096,
     5604101,
-    5604119
+    5604119,
+    5604121
   ],
-  "max_topic_id": 5604119,
+  "max_topic_id": 5604121,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -775,6 +776,10 @@
     "5604101": {
       "title": "PQMoney - quantum-resistant from genesis - RandomX mining",
       "at": "2026-12-25T17:31:59+00:00"
+    },
+    "5604121": {
+      "title": "ANN] Internet Money (IMN) | Quantum-safe wallets | GPU mined | No premine",
+      "at": "2026-12-25T20:46:59+00:00"
     }
   },
   "notified_keys": [
@@ -823,6 +828,7 @@
     "c:lousbud|lbud",
     "c:miners|neb",
     "c:mine|vkh",
+    "c:money|imn",
     "c:mordelis|mdl",
     "c:native2|btcn2",
     "c:nember|nemb",
@@ -873,6 +879,7 @@
     "t:agent coin agc cpu mineable pow chain for ai agents one command mine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
     "t:an electric cash the non rewritable",
+    "t:ann internet money imn quantum safe wallets gpu mined no premine",
     "t:armx armaxcore layer 1 pow blockchain for ordinary cpu armaxhash",
     "t:artcoin proof of work where every block is also a piece of art",
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
