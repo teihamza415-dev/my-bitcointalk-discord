@@ -259,9 +259,10 @@
     5603977,
     5603979,
     5603981,
-    5604004
+    5604004,
+    5604039
   ],
-  "max_topic_id": 5604004,
+  "max_topic_id": 5604039,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -758,6 +759,10 @@
     "5603979": {
       "title": "[ANN][TRN] Tarnelis - KawPow GPU Coin | 120 TRN / 75 sec | No Premine",
       "at": "2026-12-24T15:28:36+00:00"
+    },
+    "5604039": {
+      "title": "[ANN][SVK] Solvrik — RandomX (rx/0) CPU Coin | 64 SVK / 120s | Fair Launch",
+      "at": "2026-12-25T07:30:53+00:00"
     }
   },
   "notified_keys": [
@@ -835,6 +840,7 @@
     "c:riecoin|ric",
     "c:sealnet|slnt",
     "c:siworld|sip",
+    "c:solvrik|svk",
     "c:sovareon|svae",
     "c:swanomaly|swnm",
     "c:tachyoncoin|tch",
@@ -941,6 +947,7 @@
     "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
     "t:sovareon svae sha 256d asert sle 10 planned fair launch",
     "t:starling coin sbird sha 256 no premine launch 17 dec 20 00 utc",
+    "t:svk solvrik randomx rx 0 cpu coin 64 svk 120s fair launch",
     "t:swanomaly swnm mining simulating black swans testnet live",
     "t:swiftmonero open source monero wallet v0 2 13",
     "t:t0 testnet rime quantum resistant pow utxo chain in rust randomx ze",
