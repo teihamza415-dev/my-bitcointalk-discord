@@ -261,9 +261,10 @@
     5603981,
     5604004,
     5604039,
-    5604070
+    5604070,
+    5604096
   ],
-  "max_topic_id": 5604070,
+  "max_topic_id": 5604096,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -764,6 +765,10 @@
     "5604039": {
       "title": "[ANN][SVK] Solvrik — RandomX (rx/0) CPU Coin | 64 SVK / 120s | Fair Launch",
       "at": "2026-12-25T07:30:53+00:00"
+    },
+    "5604096": {
+      "title": "[ANN][OVD][PoW] Orvand - KawPow GPU PoW | 2-Year Halving | No Premine",
+      "at": "2026-12-25T16:16:27+00:00"
     }
   },
   "notified_keys": [
@@ -820,6 +825,7 @@
     "c:neuralblock|neu",
     "c:novarion|nvr",
     "c:nulrix|nlrx",
+    "c:orvand|ovd",
     "c:parallax|plx",
     "c:pcoin|pcn",
     "c:pocket|bblu",
@@ -920,6 +926,7 @@
     "t:new an improved shamecoin v4 0 1",
     "t:new improved shame coin",
     "t:nostra post quantum proof of work two signatures on every payment scrypt mainnet live",
+    "t:ovd pow orvand kawpow gpu pow 2 year halving no premine",
     "t:parallax plx scrypt pow cryptocurrency download wallet and miner",
     "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
     "t:persona blockchain hatch coin hatch",
