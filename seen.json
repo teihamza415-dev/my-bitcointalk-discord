@@ -268,9 +268,10 @@
     5604121,
     5604151,
     5604154,
-    5604175
+    5604175,
+    5604202
   ],
-  "max_topic_id": 5604175,
+  "max_topic_id": 5604202,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -791,6 +792,10 @@
     "5604175": {
       "title": "[ANN][ZLD][PoW] ZELDRAN  KawPow GPU PoW | 96 ZLD / 80s | 0% Premine",
       "at": "2026-12-26T13:34:03+00:00"
+    },
+    "5604202": {
+      "title": "[ANN][BVX][PoW] Brelvox  KawPow GPU PoW | 50s blocks | 72 BVX | Fair launch",
+      "at": "2026-12-26T19:35:14+00:00"
     }
   },
   "notified_keys": [
@@ -805,6 +810,7 @@
     "c:blazar|bbc",
     "c:blockchain|vey",
     "c:blokun|blun",
+    "c:brelvox|bvx",
     "c:btc|btcn2",
     "c:cairn|crn",
     "c:camo|camo",
@@ -909,6 +915,7 @@
     "t:btcn2 v4 2 0 a new chapter not a new genesis",
     "t:btcq bitcoin core fork with post quantum ml dsa signatures from block 0",
     "t:btcq post quantum bitcoin core fork testnet live no premine",
+    "t:bvx pow brelvox kawpow gpu pow 50s blocks 72 bvx fair launch",
     "t:camo camo private digital cash randomx cpu fair launch dec 15 2026",
     "t:canary pow post quantum lattice pow 4 scheme ladder no premine",
     "t:coin coin randomx v2 cpu mining unofficial community discussion",
