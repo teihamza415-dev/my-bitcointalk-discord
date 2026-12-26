@@ -269,9 +269,10 @@
     5604151,
     5604154,
     5604175,
-    5604202
+    5604202,
+    5604208
   ],
-  "max_topic_id": 5604202,
+  "max_topic_id": 5604208,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -796,12 +797,17 @@
     "5604202": {
       "title": "[ANN][BVX][PoW] Brelvox  KawPow GPU PoW | 50s blocks | 72 BVX | Fair launch",
       "at": "2026-12-26T19:35:14+00:00"
+    },
+    "5604208": {
+      "title": "[Pre-ANN] (LAVA) LavaCore - post quantum HDD/SSD blockchain (PoC mining)",
+      "at": "2026-12-26T21:20:15+00:00"
     }
   },
   "notified_keys": [
     "c:afk|time",
     "c:amagi|amg",
     "c:ann|armx",
+    "c:ann|lava",
     "c:ann|plnm",
     "c:bi3lyx|bi3",
     "c:bimbo|bmc",
@@ -946,6 +952,7 @@
     "t:lataris ltr post quantum signatures randomx cpu mining 1 min blocks no premine mit",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:lattice latt int8 gemm gpu pow pearl fork no premine launch jan 2",
+    "t:lava lavacore post quantum hdd ssd blockchain poc mining",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:linklooot lltc evm compatible randomx pow blockchain cex dex",
     "t:live mine vkh minimalist fintech life market simulator",
