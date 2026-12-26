@@ -270,9 +270,10 @@
     5604154,
     5604175,
     5604202,
-    5604208
+    5604208,
+    5604215
   ],
-  "max_topic_id": 5604208,
+  "max_topic_id": 5604215,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -801,6 +802,10 @@
     "5604208": {
       "title": "[Pre-ANN] (LAVA) LavaCore - post quantum HDD/SSD blockchain (PoC mining)",
       "at": "2026-12-26T21:20:15+00:00"
+    },
+    "5604215": {
+      "title": "[SERVICE] Forjacoin - Create your own coin: own blockchain, Windows & Linux wall",
+      "at": "2026-12-26T23:05:14+00:00"
     }
   },
   "notified_keys": [
@@ -836,6 +841,7 @@
     "c:fendral|fnd",
     "c:fenixon|fnx",
     "c:fizzy|fzy",
+    "c:forjacoin|service",
     "c:frostbit|fb",
     "c:havenite|havn",
     "c:kaos|kaos",
@@ -992,6 +998,7 @@
     "t:ric riecoin reborn riecoin core 2612 rieminer 2612 cpu mining",
     "t:rvc revocoin independent sha 256d pow no premine live relay",
     "t:sealnet slnt fair launch kawpow gpu pow native utxo assets sealgold",
+    "t:service forjacoin create your own coin own blockchain windows linux wall",
     "t:shame coin shame gpu shamehash 900t supply halves every 2 years",
     "t:shamecoin new concept coin tester and commited welcome",
     "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
