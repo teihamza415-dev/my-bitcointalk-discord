@@ -267,9 +267,10 @@
     5604119,
     5604121,
     5604151,
-    5604154
+    5604154,
+    5604175
   ],
-  "max_topic_id": 5604154,
+  "max_topic_id": 5604175,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -786,6 +787,10 @@
     "5604151": {
       "title": "[ANN][FND][PoW] Fendral - RandomX CPU PoW | 48 FND / 90s | Fair Launch",
       "at": "2026-12-26T07:48:03+00:00"
+    },
+    "5604175": {
+      "title": "[ANN][ZLD][PoW] ZELDRAN  KawPow GPU PoW | 96 ZLD / 80s | 0% Premine",
+      "at": "2026-12-26T13:34:03+00:00"
     }
   },
   "notified_keys": [
@@ -881,6 +886,7 @@
     "c:vezraqun|qzv",
     "c:vidi|vidi",
     "c:vorundex|vrx",
+    "c:zeldran|zld",
     "c:zironet|zrn",
     "t:8tc sha 256 merged with bch 30s blocks no premine",
     "t:agent coin agc cpu mineable pow chain for ai agents one command mine",
@@ -1010,6 +1016,7 @@
     "t:vrx vorundex kawpow gpu 80 vrx every 45s 100 miner payout",
     "t:xcl project xcl scrypt pow 1 min 0 fee 50 bonus open books",
     "t:z0 private by default post quantum zk proofs pow pos finality",
-    "t:zironet zrn new coin experiment proof of online poo post quantum"
+    "t:zironet zrn new coin experiment proof of online poo post quantum",
+    "t:zld pow zeldran kawpow gpu pow 96 zld 80s 0 premine"
   ]
 }
