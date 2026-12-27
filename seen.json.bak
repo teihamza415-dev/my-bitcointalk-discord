@@ -272,9 +272,10 @@
     5604202,
     5604208,
     5604215,
-    5604218
+    5604218,
+    5604243
   ],
-  "max_topic_id": 5604218,
+  "max_topic_id": 5604243,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -807,6 +808,10 @@
     "5604215": {
       "title": "[SERVICE] Forjacoin - Create your own coin: own blockchain, Windows & Linux wall",
       "at": "2026-12-26T23:05:14+00:00"
+    },
+    "5604243": {
+      "title": "[ANN] ESFC – ElevenSeventyFive Classic: the SHA-256 chain carries on",
+      "at": "2026-12-27T07:21:34+00:00"
     }
   },
   "notified_keys": [
@@ -938,6 +943,7 @@
     "t:crypternis crpn quantum safe pos ml dsa 87 testnet v2 no ico",
     "t:depan decentralized payment network proof of use",
     "t:electrum flux independent flux wallet",
+    "t:esfc elevenseventyfive classic the sha 256 chain carries on",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
     "t:fdcx feardc fair launch gpu proof of work no premine no dev tax",
     "t:fizzy fzy cpu only randomx fizzyhash no premine 2 dev fee",
