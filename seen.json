@@ -279,9 +279,10 @@
     5604294,
     5604297,
     5604300,
-    5604328
+    5604328,
+    5604330
   ],
-  "max_topic_id": 5604328,
+  "max_topic_id": 5604330,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -842,6 +843,10 @@
     "5604328": {
       "title": "[PRE-ANN] Lattorion (LTOR) | LAWP PoW | Post-Quantum | CPU + GPU | No Premine",
       "at": "2026-12-27T19:37:43+00:00"
+    },
+    "5604330": {
+      "title": "[ANN][CURA] CuraHash — Open-Source PoUW Blockchain for 3D Molecular Screening |",
+      "at": "2026-12-27T19:52:43+00:00"
     }
   },
   "notified_keys": [
@@ -872,6 +877,7 @@
     "c:coin|shbc",
     "c:coin|tch",
     "c:crypternis|crpn",
+    "c:curahash|cura",
     "c:dinero|dun",
     "c:eonproof|eproof",
     "c:feardc|fdcx",
@@ -975,6 +981,7 @@
     "t:crim coin crim new 4 algorithm asic coin first release",
     "t:crn cairn pow with mandatory post quantum signatures ml dsa 65 and a",
     "t:crypternis crpn quantum safe pos ml dsa 87 testnet v2 no ico",
+    "t:cura curahash open source pouw blockchain for 3d molecular screening",
     "t:depan decentralized payment network proof of use",
     "t:dun dinero universal post quantum ml dsa 65 3 lane fair mining",
     "t:electrum flux independent flux wallet",
