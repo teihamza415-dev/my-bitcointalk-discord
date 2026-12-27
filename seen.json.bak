@@ -277,9 +277,10 @@
     5604250,
     5604259,
     5604294,
-    5604297
+    5604297,
+    5604300
   ],
-  "max_topic_id": 5604297,
+  "max_topic_id": 5604300,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -832,6 +833,10 @@
     "5604297": {
       "title": "[ANN] RasterChain — An Independent GPU-Mined Blockchain Built for Web3 Gaming",
       "at": "2026-12-27T15:22:09+00:00"
+    },
+    "5604300": {
+      "title": "[ANN] HYPERINFINITY: Welcome to a New Experiment",
+      "at": "2026-12-27T15:37:10+00:00"
     }
   },
   "notified_keys": [
@@ -976,6 +981,7 @@
     "t:fnx fenixon sha 256 pow bitcoin core v31 0 fee pool polygon wfnx",
     "t:grao gr o fair launch no premine mineable token on base",
     "t:havenite havn kawpow fair launch jan 9 2027 18 00 utc no premine",
+    "t:hyperinfinity welcome to a new experiment",
     "t:jeva a native coin mined by presence on your phone post quantum signatu",
     "t:kaos kaos a post quantum electronic cash",
     "t:korshlab",
