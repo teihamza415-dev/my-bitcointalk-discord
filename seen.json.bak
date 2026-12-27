@@ -273,9 +273,10 @@
     5604208,
     5604215,
     5604218,
-    5604243
+    5604243,
+    5604250
   ],
-  "max_topic_id": 5604243,
+  "max_topic_id": 5604250,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -812,6 +813,10 @@
     "5604243": {
       "title": "[ANN] ESFC – ElevenSeventyFive Classic: the SHA-256 chain carries on",
       "at": "2026-12-27T07:21:34+00:00"
+    },
+    "5604250": {
+      "title": "[ANN][DUN] Dinero Universal — Post-Quantum ML-DSA-65 | 3-Lane Fair Mining",
+      "at": "2026-12-27T07:51:34+00:00"
     }
   },
   "notified_keys": [
@@ -842,6 +847,7 @@
     "c:coin|shbc",
     "c:coin|tch",
     "c:crypternis|crpn",
+    "c:dinero|dun",
     "c:eonproof|eproof",
     "c:feardc|fdcx",
     "c:fendral|fnd",
@@ -942,6 +948,7 @@
     "t:crn cairn pow with mandatory post quantum signatures ml dsa 65 and a",
     "t:crypternis crpn quantum safe pos ml dsa 87 testnet v2 no ico",
     "t:depan decentralized payment network proof of use",
+    "t:dun dinero universal post quantum ml dsa 65 3 lane fair mining",
     "t:electrum flux independent flux wallet",
     "t:esfc elevenseventyfive classic the sha 256 chain carries on",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
