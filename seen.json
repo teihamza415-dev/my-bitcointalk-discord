@@ -275,9 +275,10 @@
     5604218,
     5604243,
     5604250,
-    5604259
+    5604259,
+    5604294
   ],
-  "max_topic_id": 5604259,
+  "max_topic_id": 5604294,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -822,6 +823,10 @@
     "5604259": {
       "title": "[ANN][NLV][PoW] Nolvir — KawPow GPU PoW | 40s blocks | 56 NLV | Fair launch",
       "at": "2026-12-27T08:21:34+00:00"
+    },
+    "5604294": {
+      "title": "Fair-Launch Layer-1 Proof-of-Useful-Work (PoUW) AI Training Network",
+      "at": "2026-12-27T14:52:09+00:00"
     }
   },
   "notified_keys": [
@@ -922,6 +927,7 @@
     "c:vezraqun|qzv",
     "c:vidi|vidi",
     "c:vorundex|vrx",
+    "c:work|pouw",
     "c:zeldran|zld",
     "c:zironet|zrn",
     "t:8tc sha 256 merged with bch 30s blocks no premine",
@@ -957,6 +963,7 @@
     "t:dun dinero universal post quantum ml dsa 65 3 lane fair mining",
     "t:electrum flux independent flux wallet",
     "t:esfc elevenseventyfive classic the sha 256 chain carries on",
+    "t:fair launch layer 1 proof of useful work pouw ai training network",
     "t:fb frostbit v1 0 0 on chain spot perp l1 6 chain frost vaults",
     "t:fdcx feardc fair launch gpu proof of work no premine no dev tax",
     "t:fizzy fzy cpu only randomx fizzyhash no premine 2 dev fee",
