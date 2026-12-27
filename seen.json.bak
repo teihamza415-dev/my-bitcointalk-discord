@@ -280,9 +280,10 @@
     5604297,
     5604300,
     5604328,
-    5604330
+    5604330,
+    5604339
   ],
-  "max_topic_id": 5604330,
+  "max_topic_id": 5604339,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -847,6 +848,10 @@
     "5604330": {
       "title": "[ANN][CURA] CuraHash — Open-Source PoUW Blockchain for 3D Molecular Screening |",
       "at": "2026-12-27T19:52:43+00:00"
+    },
+    "5604339": {
+      "title": "[PRE-ANN] Steropes (STRO) — SHA-256 Hobby Coin for Home Miners (Launches Jan 3)",
+      "at": "2026-12-27T21:53:13+00:00"
     }
   },
   "notified_keys": [
@@ -936,6 +941,7 @@
     "c:siworld|sip",
     "c:solvrik|svk",
     "c:sovareon|svae",
+    "c:steropes|stro",
     "c:swanomaly|swnm",
     "c:tachyoncoin|tch",
     "c:tarnelis|trn",
@@ -1058,6 +1064,7 @@
     "t:shbeeb coin shbc gpu mining that trains an ai model bitcoin core fork no premine no i",
     "t:sovareon svae sha 256d asert sle 10 planned fair launch",
     "t:starling coin sbird sha 256 no premine launch 17 dec 20 00 utc",
+    "t:steropes stro sha 256 hobby coin for home miners launches jan 3",
     "t:svk solvrik randomx rx 0 cpu coin 64 svk 120s fair launch",
     "t:swanomaly swnm mining simulating black swans testnet live",
     "t:swiftmonero open source monero wallet v0 2 13",
