@@ -274,9 +274,10 @@
     5604215,
     5604218,
     5604243,
-    5604250
+    5604250,
+    5604259
   ],
-  "max_topic_id": 5604250,
+  "max_topic_id": 5604259,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -817,6 +818,10 @@
     "5604250": {
       "title": "[ANN][DUN] Dinero Universal — Post-Quantum ML-DSA-65 | 3-Lane Fair Mining",
       "at": "2026-12-27T07:51:34+00:00"
+    },
+    "5604259": {
+      "title": "[ANN][NLV][PoW] Nolvir — KawPow GPU PoW | 40s blocks | 56 NLV | Fair launch",
+      "at": "2026-12-27T08:21:34+00:00"
     }
   },
   "notified_keys": [
@@ -877,6 +882,7 @@
     "c:nero|bcn",
     "c:network|qsd",
     "c:neuralblock|neu",
+    "c:nolvir|nlv",
     "c:novarion|nvr",
     "c:nulrix|nlrx",
     "c:orvand|ovd",
@@ -986,6 +992,7 @@
     "t:nember nemb gpu mining for old cards no premine mainnet live",
     "t:new an improved shamecoin v4 0 1",
     "t:new improved shame coin",
+    "t:nlv pow nolvir kawpow gpu pow 40s blocks 56 nlv fair launch",
     "t:nostra post quantum proof of work two signatures on every payment scrypt mainnet live",
     "t:ovd pow orvand kawpow gpu pow 2 year halving no premine",
     "t:parallax plx scrypt pow cryptocurrency download wallet and miner",
