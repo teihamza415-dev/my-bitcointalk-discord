@@ -276,9 +276,10 @@
     5604243,
     5604250,
     5604259,
-    5604294
+    5604294,
+    5604297
   ],
-  "max_topic_id": 5604294,
+  "max_topic_id": 5604297,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -827,6 +828,10 @@
     "5604294": {
       "title": "Fair-Launch Layer-1 Proof-of-Useful-Work (PoUW) AI Training Network",
       "at": "2026-12-27T14:52:09+00:00"
+    },
+    "5604297": {
+      "title": "[ANN] RasterChain — An Independent GPU-Mined Blockchain Built for Web3 Gaming",
+      "at": "2026-12-27T15:22:09+00:00"
     }
   },
   "notified_keys": [
@@ -1022,6 +1027,7 @@
     "t:qubitcent qbct seeking independent testnet operators and reviewers",
     "t:quidcoin qdc experimental post quantum pow coin",
     "t:qur quring 0 premine pow dual post quantum sigs pioneers wanted",
+    "t:rasterchain an independent gpu mined blockchain built for web3 gaming",
     "t:reedcom rdm pure sha 256 proof of work solo pools web wallet fau",
     "t:ric riecoin reborn riecoin core 2612 rieminer 2612 cpu mining",
     "t:rvc revocoin independent sha 256d pow no premine live relay",
