@@ -278,9 +278,10 @@
     5604259,
     5604294,
     5604297,
-    5604300
+    5604300,
+    5604328
   ],
-  "max_topic_id": 5604300,
+  "max_topic_id": 5604328,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -837,6 +838,10 @@
     "5604300": {
       "title": "[ANN] HYPERINFINITY: Welcome to a New Experiment",
       "at": "2026-12-27T15:37:10+00:00"
+    },
+    "5604328": {
+      "title": "[PRE-ANN] Lattorion (LTOR) | LAWP PoW | Post-Quantum | CPU + GPU | No Premine",
+      "at": "2026-12-27T19:37:43+00:00"
     }
   },
   "notified_keys": [
@@ -885,6 +890,7 @@
     "c:lataris|ltr",
     "c:latens|ltns",
     "c:lattice|latt",
+    "c:lattorion|ltor",
     "c:linklooot|lltc",
     "c:litoreum|ltrm",
     "c:lousbud|lbud",
@@ -996,6 +1002,7 @@
     "t:lataris ltr post quantum signatures randomx cpu mining 1 min blocks no premine mit",
     "t:latens ltns shielded payments over i2p and tor mainnet beta",
     "t:lattice latt int8 gemm gpu pow pearl fork no premine launch jan 2",
+    "t:lattorion ltor lawp pow post quantum cpu gpu no premine",
     "t:lava lavacore post quantum hdd ssd blockchain poc mining",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
     "t:linklooot lltc evm compatible randomx pow blockchain cex dex",
