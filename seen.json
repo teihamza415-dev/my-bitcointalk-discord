@@ -284,9 +284,10 @@
     5604339,
     5604341,
     5604356,
-    5604428
+    5604428,
+    5604429
   ],
-  "max_topic_id": 5604428,
+  "max_topic_id": 5604429,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -863,6 +864,10 @@
     "5604428": {
       "title": "VAQYRON (VQRN)|Layer-1 PoW Blockchain|YESPOWER|Zero Premine|Pure Fair Launch",
       "at": "2026-12-28T18:10:10+00:00"
+    },
+    "5604429": {
+      "title": "[ANN] MatveyCoin (MTC) — CPU-only RandomX, fair launch, 0% premine",
+      "at": "2026-12-28T18:25:45+00:00"
     }
   },
   "notified_keys": [
@@ -916,6 +921,7 @@
     "c:linklooot|lltc",
     "c:litoreum|ltrm",
     "c:lousbud|lbud",
+    "c:matveycoin|mtc",
     "c:miners|neb",
     "c:mine|vkh",
     "c:money|imn",
@@ -1036,6 +1042,7 @@
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
     "t:ltrm cto litoreum community takeover ghostrider cpu gpu active p",
     "t:mastercoin is back and we are asking you to try to break it",
+    "t:matveycoin mtc cpu only randomx fair launch 0 premine",
     "t:mdl mordelis kawpow gpu coin 150 mdl 2 min no premine",
     "t:munex proof of spatial work",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
