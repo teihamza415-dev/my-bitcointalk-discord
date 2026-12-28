@@ -282,9 +282,10 @@
     5604328,
     5604330,
     5604339,
-    5604341
+    5604341,
+    5604356
   ],
-  "max_topic_id": 5604341,
+  "max_topic_id": 5604356,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -853,6 +854,10 @@
     "5604339": {
       "title": "[PRE-ANN] Steropes (STRO) — SHA-256 Hobby Coin for Home Miners (Launches Jan 3)",
       "at": "2026-12-27T21:53:13+00:00"
+    },
+    "5604356": {
+      "title": "[ANN] Korsh Exchange — No-KYC Spot & AMM Crypto Exchange | 0% Fee Promo",
+      "at": "2026-12-28T02:24:11+00:00"
     }
   },
   "notified_keys": [
@@ -1004,6 +1009,7 @@
     "t:hyperinfinity welcome to a new experiment",
     "t:jeva a native coin mined by presence on your phone post quantum signatu",
     "t:kaos kaos a post quantum electronic cash",
+    "t:korsh exchange no kyc spot amm crypto exchange 0 fee promo",
     "t:korshlab",
     "t:kovium kov post quantum signatures reversible transfers pow",
     "t:krss korsis post quantum pow 0 premine btc 979 988 fair launch",
