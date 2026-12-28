@@ -283,9 +283,10 @@
     5604330,
     5604339,
     5604341,
-    5604356
+    5604356,
+    5604428
   ],
-  "max_topic_id": 5604356,
+  "max_topic_id": 5604428,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -858,6 +859,10 @@
     "5604356": {
       "title": "[ANN] Korsh Exchange — No-KYC Spot & AMM Crypto Exchange | 0% Fee Promo",
       "at": "2026-12-28T02:24:11+00:00"
+    },
+    "5604428": {
+      "title": "VAQYRON (VQRN)|Layer-1 PoW Blockchain|YESPOWER|Zero Premine|Pure Fair Launch",
+      "at": "2026-12-28T18:10:10+00:00"
     }
   },
   "notified_keys": [
@@ -957,6 +962,7 @@
     "c:ulvantis|ulv",
     "c:umiqo|umiq",
     "c:v4|btcn2",
+    "c:vaqyron|vqrn",
     "c:veinium|vnm",
     "c:vezraqun|qzv",
     "c:vidi|vidi",
@@ -1098,6 +1104,7 @@
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
     "t:umbra project hide in plain sight vpn post q encryption zk proofs",
     "t:umiqo umiq apos zero fee transfers ed25519 ml dsa 65",
+    "t:vaqyron vqrn layer 1 pow blockchain yespower zero premine pure fair launch",
     "t:veinium vnm merged mined multi algo pow fair launch 2 jan 2027",
     "t:veylon blockchain vey post quantum pow ml dsa 65 0 premine",
     "t:vezraqun qzv dual post quantum security qca gpu pow fair lau",
