@@ -295,9 +295,10 @@
     5604518,
     5604537,
     5604560,
-    5604561
+    5604561,
+    5604572
   ],
-  "max_topic_id": 5604561,
+  "max_topic_id": 5604572,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -902,6 +903,10 @@
     "5604560": {
       "title": "NUMEN NETWORK — 538 Million NUMN Burn. A New Era Begins.",
       "at": "2026-12-29T19:58:30+00:00"
+    },
+    "5604572": {
+      "title": "[ANN] DGB2 DigiByte-II | Community Upgrade | SHA-256 + Scrypt Merged Mining",
+      "at": "2026-12-29T23:14:26+00:00"
     }
   },
   "notified_keys": [
@@ -1044,6 +1049,7 @@
     "t:crypternis crpn quantum safe pos ml dsa 87 testnet v2 no ico",
     "t:cura curahash open source pouw blockchain for 3d molecular screening",
     "t:depan decentralized payment network proof of use",
+    "t:dgb2 digibyte ii community upgrade sha 256 scrypt merged mining",
     "t:dun dinero universal post quantum ml dsa 65 3 lane fair mining",
     "t:electrum flux independent flux wallet",
     "t:esfc elevenseventyfive classic the sha 256 chain carries on",
