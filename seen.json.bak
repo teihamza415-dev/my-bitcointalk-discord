@@ -293,9 +293,10 @@
     5604506,
     5604517,
     5604518,
-    5604537
+    5604537,
+    5604560
   ],
-  "max_topic_id": 5604537,
+  "max_topic_id": 5604560,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -896,6 +897,10 @@
     "5604537": {
       "title": "[ANN][TESTNET] MLCoin: post-quantum signatures, CPU mining, no founder share",
       "at": "2026-12-29T16:13:30+00:00"
+    },
+    "5604560": {
+      "title": "NUMEN NETWORK — 538 Million NUMN Burn. A New Era Begins.",
+      "at": "2026-12-29T19:58:30+00:00"
     }
   },
   "notified_keys": [
@@ -1085,6 +1090,7 @@
     "t:new improved shame coin",
     "t:nlv pow nolvir kawpow gpu pow 40s blocks 56 nlv fair launch",
     "t:nostra post quantum proof of work two signatures on every payment scrypt mainnet live",
+    "t:numen network 538 million numn burn a new era begins",
     "t:ovd pow orvand kawpow gpu pow 2 year halving no premine",
     "t:parallax plx scrypt pow cryptocurrency download wallet and miner",
     "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
