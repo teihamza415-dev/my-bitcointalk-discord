@@ -292,9 +292,10 @@
     5604504,
     5604506,
     5604517,
-    5604518
+    5604518,
+    5604537
   ],
-  "max_topic_id": 5604518,
+  "max_topic_id": 5604537,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -891,6 +892,10 @@
     "5604518": {
       "title": "[ANN] AuLEØN — Independent PoW Blockchain | Offline Transactions | Post-Quantum",
       "at": "2026-12-29T13:57:35+00:00"
+    },
+    "5604537": {
+      "title": "[ANN][TESTNET] MLCoin: post-quantum signatures, CPU mining, no founder share",
+      "at": "2026-12-29T16:13:30+00:00"
     }
   },
   "notified_keys": [
@@ -1123,6 +1128,7 @@
     "t:testnet 0 nulrix nlrx gpu pow on tensor cores halo 2 browser wallet",
     "t:testnet bittruss trss cpu mined quantum safe public testnet",
     "t:testnet eonproof eproof post quantum proof of work fair launch",
+    "t:testnet mlcoin post quantum signatures cpu mining no founder share",
     "t:testnet nau new gold cpu mined 21m supply no premine",
     "t:testnet neuralblock neu pow where every hash trains an ai model",
     "t:testnet omr omegaman coin randomx cpu pow fair launch 0 premine",
