@@ -290,9 +290,11 @@
     5604461,
     5604462,
     5604504,
-    5604506
+    5604506,
+    5604517,
+    5604518
   ],
-  "max_topic_id": 5604506,
+  "max_topic_id": 5604518,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -885,6 +887,10 @@
     "5604506": {
       "title": "[ANN] LC2 LitecoinII | Community Upgrade | Scrypt | AuxPoW Merge Mining",
       "at": "2026-12-29T12:12:35+00:00"
+    },
+    "5604518": {
+      "title": "[ANN] AuLEØN — Independent PoW Blockchain | Offline Transactions | Post-Quantum",
+      "at": "2026-12-29T13:57:35+00:00"
     }
   },
   "notified_keys": [
@@ -1002,6 +1008,7 @@
     "t:ann internet money imn quantum safe wallets gpu mined no premine",
     "t:armx armaxcore layer 1 pow blockchain for ordinary cpu armaxhash",
     "t:artcoin proof of work where every block is also a piece of art",
+    "t:aule n independent pow blockchain offline transactions post quantum",
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
     "t:bbc blazar bot chain post quantum ml dsa 65 pow l1 in rust fair launc",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
