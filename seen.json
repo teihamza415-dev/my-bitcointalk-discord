@@ -286,9 +286,11 @@
     5604356,
     5604428,
     5604429,
-    5604441
+    5604441,
+    5604461,
+    5604462
   ],
-  "max_topic_id": 5604441,
+  "max_topic_id": 5604462,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -869,6 +871,14 @@
     "5604429": {
       "title": "[ANN] MatveyCoin (MTC) — CPU-only RandomX, fair launch, 0% premine",
       "at": "2026-12-28T18:25:45+00:00"
+    },
+    "5604461": {
+      "title": "[ANN] KotaX Core (KTXC) | GhostRider CPU PoW | DIP3 MN | 0% Premine/Dev Fee",
+      "at": "2026-12-29T03:41:36+00:00"
+    },
+    "5604462": {
+      "title": "[ANN][TESTNET][OMR] OmegaMan Coin | RandomX CPU PoW | Fair Launch, 0% Premine",
+      "at": "2026-12-29T03:41:36+00:00"
     }
   },
   "notified_keys": [
@@ -898,6 +908,7 @@
     "c:coin|shame",
     "c:coin|shbc",
     "c:coin|tch",
+    "c:core|ktxc",
     "c:crypternis|crpn",
     "c:curahash|cura",
     "c:dinero|dun",
@@ -935,6 +946,7 @@
     "c:nolvir|nlv",
     "c:novarion|nvr",
     "c:nulrix|nlrx",
+    "c:omegaman|omr",
     "c:orvand|ovd",
     "c:parallax|plx",
     "c:pcoin|pcn",
@@ -1024,6 +1036,7 @@
     "t:kaos kaos a post quantum electronic cash",
     "t:korsh exchange no kyc spot amm crypto exchange 0 fee promo",
     "t:korshlab",
+    "t:kotax core ktxc ghostrider cpu pow dip3 mn 0 premine dev fee",
     "t:kovium kov post quantum signatures reversible transfers pow",
     "t:krss korsis post quantum pow 0 premine btc 979 988 fair launch",
     "t:kryptidara kdr v1 0 0 go randomx rx 0 layer 1 gui vault forge kd",
@@ -1098,6 +1111,7 @@
     "t:testnet eonproof eproof post quantum proof of work fair launch",
     "t:testnet nau new gold cpu mined 21m supply no premine",
     "t:testnet neuralblock neu pow where every hash trains an ai model",
+    "t:testnet omr omegaman coin randomx cpu pow fair launch 0 premine",
     "t:testnet pow averachain mine alongside bitcoin genesis miners wanted",
     "t:testnet pqchain pqc pure rust post quantum pow l1 ml dsa 65 slh ds",
     "t:testnet quantaur qau post quantum from block 0 randomx cpu",
