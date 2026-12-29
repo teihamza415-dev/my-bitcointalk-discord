@@ -289,9 +289,10 @@
     5604441,
     5604461,
     5604462,
-    5604504
+    5604504,
+    5604506
   ],
-  "max_topic_id": 5604504,
+  "max_topic_id": 5604506,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -880,6 +881,10 @@
     "5604462": {
       "title": "[ANN][TESTNET][OMR] OmegaMan Coin | RandomX CPU PoW | Fair Launch, 0% Premine",
       "at": "2026-12-29T03:41:36+00:00"
+    },
+    "5604506": {
+      "title": "[ANN] LC2 LitecoinII | Community Upgrade | Scrypt | AuxPoW Merge Mining",
+      "at": "2026-12-29T12:12:35+00:00"
     }
   },
   "notified_keys": [
@@ -1052,6 +1057,7 @@
     "t:lattorion ltor lawp pow post quantum cpu gpu no premine",
     "t:lava lavacore post quantum hdd ssd blockchain poc mining",
     "t:lbud lousbud coin the qu bec coin kawpow 1 pplns pool solana bri",
+    "t:lc2 litecoinii community upgrade scrypt auxpow merge mining",
     "t:linklooot lltc evm compatible randomx pow blockchain cex dex",
     "t:live mine vkh minimalist fintech life market simulator",
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
