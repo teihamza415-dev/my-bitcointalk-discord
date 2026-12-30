@@ -296,9 +296,10 @@
     5604537,
     5604560,
     5604561,
-    5604572
+    5604572,
+    5604578
   ],
-  "max_topic_id": 5604572,
+  "max_topic_id": 5604578,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -907,6 +908,10 @@
     "5604572": {
       "title": "[ANN] DGB2 DigiByte-II | Community Upgrade | SHA-256 + Scrypt Merged Mining",
       "at": "2026-12-29T23:14:26+00:00"
+    },
+    "5604578": {
+      "title": "[ANN] Forjacoin (FRJ) | Scrypt PoW | No premine | CPU mining | Pool & Explorer",
+      "at": "2026-12-30T00:59:26+00:00"
     }
   },
   "notified_keys": [
@@ -945,6 +950,7 @@
     "c:fendral|fnd",
     "c:fenixon|fnx",
     "c:fizzy|fzy",
+    "c:forjacoin|frj",
     "c:forjacoin|service",
     "c:frostbit|fb",
     "c:havenite|havn",
@@ -1059,6 +1065,7 @@
     "t:fizzy fzy cpu only randomx fizzyhash no premine 2 dev fee",
     "t:fnd pow fendral randomx cpu pow 48 fnd 90s fair launch",
     "t:fnx fenixon sha 256 pow bitcoin core v31 0 fee pool polygon wfnx",
+    "t:forjacoin frj scrypt pow no premine cpu mining pool explorer",
     "t:grao gr o fair launch no premine mineable token on base",
     "t:havenite havn kawpow fair launch jan 9 2027 18 00 utc no premine",
     "t:hyperinfinity welcome to a new experiment",
