@@ -298,9 +298,10 @@
     5604561,
     5604572,
     5604578,
-    5604626
+    5604626,
+    5604668
   ],
-  "max_topic_id": 5604626,
+  "max_topic_id": 5604668,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -917,6 +918,10 @@
     "5604626": {
       "title": "[ANN] QuantumDAG (QDAG) | PoW BlockDAG | ML-DSA | 10 BPS | No premine | 8 Jan 20",
       "at": "2026-12-30T11:15:59+00:00"
+    },
+    "5604668": {
+      "title": "[ANN][KSH] Korsh Core v0.1.0 | Multi-Algo PoW | Sovereign L1 | ML-DSA-65",
+      "at": "2026-12-30T18:32:07+00:00"
     }
   },
   "notified_keys": [
@@ -960,6 +965,7 @@
     "c:frostbit|fb",
     "c:havenite|havn",
     "c:kaos|kaos",
+    "c:korsh|ksh",
     "c:korsis|krss",
     "c:kovium|kov",
     "c:kryptidara|kdr",
@@ -1085,6 +1091,7 @@
     "t:kryptidara kdr v1 0 0 go randomx rx 0 layer 1 gui vault forge kd",
     "t:kryptos",
     "t:kryvon krvn world s most lightweight post quantum chain",
+    "t:ksh korsh core v0 1 0 multi algo pow sovereign l1 ml dsa 65",
     "t:kubrix kbrx evm layer 1 mined with a usb c pod one device one miner",
     "t:kunoda pow ghostrider smartnodes 120s block 500k collateral",
     "t:kynthra quantum safe e cash paper",
