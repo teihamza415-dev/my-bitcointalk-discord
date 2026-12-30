@@ -297,9 +297,10 @@
     5604560,
     5604561,
     5604572,
-    5604578
+    5604578,
+    5604626
   ],
-  "max_topic_id": 5604578,
+  "max_topic_id": 5604626,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -912,6 +913,10 @@
     "5604578": {
       "title": "[ANN] Forjacoin (FRJ) | Scrypt PoW | No premine | CPU mining | Pool & Explorer",
       "at": "2026-12-30T00:59:26+00:00"
+    },
+    "5604626": {
+      "title": "[ANN] QuantumDAG (QDAG) | PoW BlockDAG | ML-DSA | 10 BPS | No premine | 8 Jan 20",
+      "at": "2026-12-30T11:15:59+00:00"
     }
   },
   "notified_keys": [
@@ -993,6 +998,7 @@
     "c:qnova|qnv",
     "c:qrystal|pqrgb",
     "c:quantaur|qau",
+    "c:quantumdag|qdag",
     "c:qubitcent|qbct",
     "c:quidcoin|qdc",
     "c:quorrin|qrrn",
@@ -1123,6 +1129,7 @@
     "t:qrystal pqrgb 21 000 quantum resistant rgb21 crystals on bitcoin whi",
     "t:qth qutherchain super blockchain pioneer of next gen layer 1 tech",
     "t:quantum cash qtmc post quantum signatures ml dsa 65 sha3 256 pow rust",
+    "t:quantumdag qdag pow blockdag ml dsa 10 bps no premine 8 jan 20",
     "t:qubitcent qbct seeking independent testnet operators and reviewers",
     "t:quidcoin qdc experimental post quantum pow coin",
     "t:qur quring 0 premine pow dual post quantum sigs pioneers wanted",
