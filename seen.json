@@ -300,9 +300,10 @@
     5604578,
     5604626,
     5604668,
-    5604695
+    5604695,
+    5604697
   ],
-  "max_topic_id": 5604695,
+  "max_topic_id": 5604697,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -923,6 +924,10 @@
     "5604668": {
       "title": "[ANN][KSH] Korsh Core v0.1.0 | Multi-Algo PoW | Sovereign L1 | ML-DSA-65",
       "at": "2026-12-30T18:32:07+00:00"
+    },
+    "5604697": {
+      "title": "[ANN] Dabn Coin (DBNC) | RandomX CPU mining | No premine | Bitcoin Core fork",
+      "at": "2026-12-31T00:17:38+00:00"
     }
   },
   "notified_keys": [
@@ -947,6 +952,7 @@
     "c:coin|agc",
     "c:coin|coin",
     "c:coin|crim",
+    "c:coin|dbnc",
     "c:coin|hatch",
     "c:coin|sbird",
     "c:coin|shame",
@@ -1067,6 +1073,7 @@
     "t:crn cairn pow with mandatory post quantum signatures ml dsa 65 and a",
     "t:crypternis crpn quantum safe pos ml dsa 87 testnet v2 no ico",
     "t:cura curahash open source pouw blockchain for 3d molecular screening",
+    "t:dabn coin dbnc randomx cpu mining no premine bitcoin core fork",
     "t:depan decentralized payment network proof of use",
     "t:dgb2 digibyte ii community upgrade sha 256 scrypt merged mining",
     "t:dun dinero universal post quantum ml dsa 65 3 lane fair mining",
