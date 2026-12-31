@@ -301,9 +301,10 @@
     5604626,
     5604668,
     5604695,
-    5604697
+    5604697,
+    5604729
   ],
-  "max_topic_id": 5604697,
+  "max_topic_id": 5604729,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -928,6 +929,10 @@
     "5604697": {
       "title": "[ANN] Dabn Coin (DBNC) | RandomX CPU mining | No premine | Bitcoin Core fork",
       "at": "2026-12-31T00:17:38+00:00"
+    },
+    "5604729": {
+      "title": "[ANN] I built a cryptocurrency for people who use too much AI",
+      "at": "2026-12-31T08:33:25+00:00"
     }
   },
   "notified_keys": [
@@ -1089,6 +1094,7 @@
     "t:grao gr o fair launch no premine mineable token on base",
     "t:havenite havn kawpow fair launch jan 9 2027 18 00 utc no premine",
     "t:hyperinfinity welcome to a new experiment",
+    "t:i built a cryptocurrency for people who use too much ai",
     "t:jeva a native coin mined by presence on your phone post quantum signatu",
     "t:kaos kaos a post quantum electronic cash",
     "t:korsh exchange no kyc spot amm crypto exchange 0 fee promo",
