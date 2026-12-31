@@ -309,9 +309,10 @@
     5604753,
     5604758,
     5604778,
-    5604788
+    5604788,
+    5604790
   ],
-  "max_topic_id": 5604788,
+  "max_topic_id": 5604790,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -964,6 +965,10 @@
     "5604788": {
       "title": "[SVC] Introducing SaveCoin SHA512 blockchain/anonymous p2p transport",
       "at": "2026-12-31T19:19:30+00:00"
+    },
+    "5604790": {
+      "title": "[ANN] Rede Sal (SAL) | Native PoW | Argon2id CPU Mining",
+      "at": "2026-12-31T20:20:13+00:00"
     }
   },
   "notified_keys": [
@@ -1060,6 +1065,7 @@
     "c:reedcom|rdm",
     "c:revocoin|rvc",
     "c:riecoin|ric",
+    "c:sal|sal",
     "c:sealnet|slnt",
     "c:siworld|sip",
     "c:solvrik|svk",
@@ -1195,6 +1201,7 @@
     "t:quidcoin qdc experimental post quantum pow coin",
     "t:qur quring 0 premine pow dual post quantum sigs pioneers wanted",
     "t:rasterchain an independent gpu mined blockchain built for web3 gaming",
+    "t:rede sal sal native pow argon2id cpu mining",
     "t:reedcom rdm pure sha 256 proof of work solo pools web wallet fau",
     "t:ric riecoin reborn riecoin core 2612 rieminer 2612 cpu mining",
     "t:rvc revocoin independent sha 256d pow no premine live relay",
