@@ -310,9 +310,10 @@
     5604758,
     5604778,
     5604788,
-    5604790
+    5604790,
+    5604794
   ],
-  "max_topic_id": 5604790,
+  "max_topic_id": 5604794,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -969,6 +970,10 @@
     "5604790": {
       "title": "[ANN] Rede Sal (SAL) | Native PoW | Argon2id CPU Mining",
       "at": "2026-12-31T20:20:13+00:00"
+    },
+    "5604794": {
+      "title": "[ANN] HIMEX Smart Chain (HMX) | EVM L1 | Chain ID 810161 | 300Y 3-Pool Emission",
+      "at": "2026-12-31T22:50:13+00:00"
     }
   },
   "notified_keys": [
@@ -990,6 +995,7 @@
     "c:cairn|crn",
     "c:camo|camo",
     "c:cash|qtmc",
+    "c:chain|hmx",
     "c:chain|lrb",
     "c:coin|agc",
     "c:coin|coin",
@@ -1138,6 +1144,7 @@
     "t:forjacoin frj scrypt pow no premine cpu mining pool explorer",
     "t:grao gr o fair launch no premine mineable token on base",
     "t:havenite havn kawpow fair launch jan 9 2027 18 00 utc no premine",
+    "t:himex smart chain hmx evm l1 chain id 810161 300y 3 pool emission",
     "t:hyperinfinity welcome to a new experiment",
     "t:i built a cryptocurrency for people who use too much ai",
     "t:jeva a native coin mined by presence on your phone post quantum signatu",
