@@ -308,9 +308,10 @@
     5604744,
     5604753,
     5604758,
-    5604778
+    5604778,
+    5604788
   ],
-  "max_topic_id": 5604778,
+  "max_topic_id": 5604788,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -959,6 +960,10 @@
     "5604778": {
       "title": "[ANN] 1x0 One of None | Clean Split from DGB2 | SHA-256 + Scrypt Mining",
       "at": "2026-12-31T17:49:30+00:00"
+    },
+    "5604788": {
+      "title": "[SVC] Introducing SaveCoin SHA512 blockchain/anonymous p2p transport",
+      "at": "2026-12-31T19:19:30+00:00"
     }
   },
   "notified_keys": [
@@ -1004,6 +1009,7 @@
     "c:forjacoin|service",
     "c:frostbit|fb",
     "c:havenite|havn",
+    "c:introducing|svc",
     "c:kaos|kaos",
     "c:korsh|ksh",
     "c:korsis|krss",
@@ -1200,6 +1206,7 @@
     "t:sovareon svae sha 256d asert sle 10 planned fair launch",
     "t:starling coin sbird sha 256 no premine launch 17 dec 20 00 utc",
     "t:steropes stro sha 256 hobby coin for home miners launches jan 3",
+    "t:svc introducing savecoin sha512 blockchain anonymous p2p transport",
     "t:svk solvrik randomx rx 0 cpu coin 64 svk 120s fair launch",
     "t:swanomaly swnm mining simulating black swans testnet live",
     "t:swiftmonero open source monero wallet v0 2 13",
