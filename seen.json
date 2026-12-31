@@ -306,9 +306,10 @@
     5604732,
     5604740,
     5604744,
-    5604753
+    5604753,
+    5604758
   ],
-  "max_topic_id": 5604753,
+  "max_topic_id": 5604758,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -949,6 +950,10 @@
     "5604753": {
       "title": "[ANN] BDLXS (BXL) - SHA-256d + RandomX, mine at home",
       "at": "2026-12-31T12:49:07+00:00"
+    },
+    "5604758": {
+      "title": "[ANN] Daxyra (DXR) | Private CPU coin | Mainnet launch: 31 Dec 2026, 19:00 UTC",
+      "at": "2026-12-31T13:34:07+00:00"
     }
   },
   "notified_keys": [
@@ -983,6 +988,7 @@
     "c:core|ktxc",
     "c:crypternis|crpn",
     "c:curahash|cura",
+    "c:daxyra|dxr",
     "c:dinero|dun",
     "c:eonproof|eproof",
     "c:feardc|fdcx",
@@ -1099,6 +1105,7 @@
     "t:crypternis crpn quantum safe pos ml dsa 87 testnet v2 no ico",
     "t:cura curahash open source pouw blockchain for 3d molecular screening",
     "t:dabn coin dbnc randomx cpu mining no premine bitcoin core fork",
+    "t:daxyra dxr private cpu coin mainnet launch 31 dec 2026 19 00 utc",
     "t:depan decentralized payment network proof of use",
     "t:dgb2 digibyte ii community upgrade sha 256 scrypt merged mining",
     "t:dun dinero universal post quantum ml dsa 65 3 lane fair mining",
