@@ -305,9 +305,10 @@
     5604729,
     5604732,
     5604740,
-    5604744
+    5604744,
+    5604753
   ],
-  "max_topic_id": 5604744,
+  "max_topic_id": 5604753,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -944,6 +945,10 @@
     "5604744": {
       "title": "[ANN] [QCR] QuantaCore | Post-Quantum ML-DSA-65 | Argon2id CPU PoW | Fair Launch",
       "at": "2026-12-31T10:49:08+00:00"
+    },
+    "5604753": {
+      "title": "[ANN] BDLXS (BXL) - SHA-256d + RandomX, mine at home",
+      "at": "2026-12-31T12:49:07+00:00"
     }
   },
   "notified_keys": [
@@ -952,6 +957,7 @@
     "c:ann|armx",
     "c:ann|lava",
     "c:ann|plnm",
+    "c:bdlxs|bxl",
     "c:bi3lyx|bi3",
     "c:bimbo|bmc",
     "c:bitcoin|btc03",
@@ -1070,6 +1076,7 @@
     "t:aura post quantum randomx cpu mining 70m supply public testnet",
     "t:bbc blazar bot chain post quantum ml dsa 65 pow l1 in rust fair launc",
     "t:bblu pocket miner a new home for nerdminers real coins each block",
+    "t:bdlxs bxl sha 256d randomx mine at home",
     "t:bi3lyx bi3 yespower cpu mining post quantum ml dsa 21m no ico",
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
     "t:bitcoin blu is now based on the source code 32 1 of bitcoin",
