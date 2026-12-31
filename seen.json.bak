@@ -307,9 +307,10 @@
     5604740,
     5604744,
     5604753,
-    5604758
+    5604758,
+    5604778
   ],
-  "max_topic_id": 5604758,
+  "max_topic_id": 5604778,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -954,6 +955,10 @@
     "5604758": {
       "title": "[ANN] Daxyra (DXR) | Private CPU coin | Mainnet launch: 31 Dec 2026, 19:00 UTC",
       "at": "2026-12-31T13:34:07+00:00"
+    },
+    "5604778": {
+      "title": "[ANN] 1x0 One of None | Clean Split from DGB2 | SHA-256 + Scrypt Mining",
+      "at": "2026-12-31T17:49:30+00:00"
     }
   },
   "notified_keys": [
@@ -1071,6 +1076,7 @@
     "c:work|pouw",
     "c:zeldran|zld",
     "c:zironet|zrn",
+    "t:1x0 one of none clean split from dgb2 sha 256 scrypt mining",
     "t:8tc sha 256 merged with bch 30s blocks no premine",
     "t:agent coin agc cpu mineable pow chain for ai agents one command mine",
     "t:amagi amg zero fees fair launch no premine sha 256 1 dec 22 00",
