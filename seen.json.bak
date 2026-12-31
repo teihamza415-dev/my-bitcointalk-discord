@@ -303,9 +303,10 @@
     5604695,
     5604697,
     5604729,
-    5604732
+    5604732,
+    5604740
   ],
-  "max_topic_id": 5604732,
+  "max_topic_id": 5604740,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -934,6 +935,10 @@
     "5604729": {
       "title": "[ANN] I built a cryptocurrency for people who use too much AI",
       "at": "2026-12-31T08:33:25+00:00"
+    },
+    "5604740": {
+      "title": "🔵 [ANN] Bitcoin-Blu is now based on the Source-Code 32.1 of Bitcoin",
+      "at": "2026-12-31T09:49:07+00:00"
     }
   },
   "notified_keys": [
@@ -1061,6 +1066,7 @@
     "t:bblu pocket miner a new home for nerdminers real coins each block",
     "t:bi3lyx bi3 yespower cpu mining post quantum ml dsa 21m no ico",
     "t:bitcoin 03 btc03 sha 256 bitcoin core fork calibrated genesis",
+    "t:bitcoin blu is now based on the source code 32 1 of bitcoin",
     "t:bitcoin qnics bqn quantum proof bitcoin ml dsa randomx cpu",
     "t:bloc nero bcn randomx rx 0 privacy pow official pool explorer",
     "t:blokun blun post quantum browser mined no premine mainnet opens dec 11 2026 03 01 utc",
