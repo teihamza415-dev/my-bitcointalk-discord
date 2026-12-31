@@ -304,9 +304,10 @@
     5604697,
     5604729,
     5604732,
-    5604740
+    5604740,
+    5604744
   ],
-  "max_topic_id": 5604740,
+  "max_topic_id": 5604744,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -939,6 +940,10 @@
     "5604740": {
       "title": "🔵 [ANN] Bitcoin-Blu is now based on the Source-Code 32.1 of Bitcoin",
       "at": "2026-12-31T09:49:07+00:00"
+    },
+    "5604744": {
+      "title": "[ANN] [QCR] QuantaCore | Post-Quantum ML-DSA-65 | Argon2id CPU PoW | Fair Launch",
+      "at": "2026-12-31T10:49:08+00:00"
     }
   },
   "notified_keys": [
@@ -1021,6 +1026,7 @@
     "c:qnics|bqn",
     "c:qnova|qnv",
     "c:qrystal|pqrgb",
+    "c:quantacore|qcr",
     "c:quantaur|qau",
     "c:quantumdag|qdag",
     "c:qubitcent|qbct",
@@ -1152,6 +1158,7 @@
     "t:project lode extending proof of work at the protocol level kawpow",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
     "t:qased network qsd post quantum l1 bonding curve launch 12 dec 2026",
+    "t:qcr quantacore post quantum ml dsa 65 argon2id cpu pow fair launch",
     "t:qnova qnv cpu miners wanted for a post quantum testnet",
     "t:qrrn quorrin kawpow gpu coin no premine no dev fee",
     "t:qrystal pqrgb 21 000 quantum resistant rgb21 crystals on bitcoin whi",
