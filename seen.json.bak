@@ -318,9 +318,10 @@
     5604863,
     5604866,
     5604877,
-    5604883
+    5604883,
+    5604888
   ],
-  "max_topic_id": 5604883,
+  "max_topic_id": 5604888,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -1009,6 +1010,10 @@
     "5604883": {
       "title": "[ANN] Murimaru ($MRMR) | Post-quantum private network, no exit nodes, Proof of B",
       "at": "2027-01-01T18:52:20+00:00"
+    },
+    "5604888": {
+      "title": "[PRE-ANN] VirtualCoin (VC) 4.71 | Yespower PoW | 60s Blocks | 2014-2027 | Jan 1",
+      "at": "2027-01-01T20:07:20+00:00"
     }
   },
   "notified_keys": [
@@ -1130,6 +1135,7 @@
     "c:veinium|vnm",
     "c:vezraqun|qzv",
     "c:vidi|vidi",
+    "c:virtualcoin|vc",
     "c:vorundex|vrx",
     "c:work|pouw",
     "c:zeldran|zld",
@@ -1301,6 +1307,7 @@
     "t:veylon blockchain vey post quantum pow ml dsa 65 0 premine",
     "t:vezraqun qzv dual post quantum security qca gpu pow fair lau",
     "t:vidi vidi gpu mining real ai inference verified 0 premine dec 17",
+    "t:virtualcoin vc 4 71 yespower pow 60s blocks 2014 2027 jan 1",
     "t:vrx vorundex kawpow gpu 80 vrx every 45s 100 miner payout",
     "t:xcl project xcl scrypt pow 1 min 0 fee 50 bonus open books",
     "t:z0 private by default post quantum zk proofs pow pos finality",
