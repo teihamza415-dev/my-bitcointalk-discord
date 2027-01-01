@@ -316,9 +316,10 @@
     5604836,
     5604849,
     5604863,
-    5604866
+    5604866,
+    5604877
   ],
-  "max_topic_id": 5604866,
+  "max_topic_id": 5604877,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -999,6 +1000,10 @@
     "5604866": {
       "title": "[PRE-ANN] QuanCoin | Two Windows PCs wanted for a payment test",
       "at": "2027-01-01T15:51:43+00:00"
+    },
+    "5604877": {
+      "title": "# Numen Network: Building the Future of Decentralized Development Together",
+      "at": "2027-01-01T18:07:20+00:00"
     }
   },
   "notified_keys": [
@@ -1214,6 +1219,7 @@
     "t:nlv pow nolvir kawpow gpu pow 40s blocks 56 nlv fair launch",
     "t:nostra post quantum proof of work two signatures on every payment scrypt mainnet live",
     "t:numen network 538 million numn burn a new era begins",
+    "t:numen network building the future of decentralized development together",
     "t:ovd pow orvand kawpow gpu pow 2 year halving no premine",
     "t:parallax plx scrypt pow cryptocurrency download wallet and miner",
     "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
