@@ -313,9 +313,10 @@
     5604790,
     5604794,
     5604810,
-    5604836
+    5604836,
+    5604849
   ],
-  "max_topic_id": 5604836,
+  "max_topic_id": 5604849,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -984,6 +985,10 @@
     "5604836": {
       "title": "[ANN][TCH] The First 100 Miners — Join the CPU Mining Challenge",
       "at": "2027-01-01T09:51:16+00:00"
+    },
+    "5604849": {
+      "title": "[ANN] Marbles (MRBLS) - post-quantum, CPU mining, instant payments [TESTNET]",
+      "at": "2027-01-01T12:06:44+00:00"
     }
   },
   "notified_keys": [
@@ -1045,6 +1050,7 @@
     "c:linklooot|lltc",
     "c:litoreum|ltrm",
     "c:lousbud|lbud",
+    "c:marbles|mrbls",
     "c:matveycoin|mtc",
     "c:miners|neb",
     "c:mine|vkh",
@@ -1184,6 +1190,7 @@
     "t:live mine vkh minimalist fintech life market simulator",
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
     "t:ltrm cto litoreum community takeover ghostrider cpu gpu active p",
+    "t:marbles mrbls post quantum cpu mining instant payments testnet",
     "t:mastercoin is back and we are asking you to try to break it",
     "t:matveycoin mtc cpu only randomx fair launch 0 premine",
     "t:mdl mordelis kawpow gpu coin 150 mdl 2 min no premine",
