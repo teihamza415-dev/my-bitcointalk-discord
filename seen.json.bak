@@ -311,9 +311,10 @@
     5604778,
     5604788,
     5604790,
-    5604794
+    5604794,
+    5604810
   ],
-  "max_topic_id": 5604794,
+  "max_topic_id": 5604810,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -974,6 +975,10 @@
     "5604794": {
       "title": "[ANN] HIMEX Smart Chain (HMX) | EVM L1 | Chain ID 810161 | 300Y 3-Pool Emission",
       "at": "2026-12-31T22:50:13+00:00"
+    },
+    "5604810": {
+      "title": "[ANN] PSYROB (PSY) - Official thread | CPU-mined block-DAG | TESTNET ONLY",
+      "at": "2027-01-01T02:35:50+00:00"
     }
   },
   "notified_keys": [
@@ -1057,6 +1062,7 @@
     "c:powmachina|powm",
     "c:pqchain|pqc",
     "c:project|xcl",
+    "c:psyrob|psy",
     "c:qnics|bqn",
     "c:qnova|qnv",
     "c:qrystal|pqrgb",
@@ -1195,6 +1201,7 @@
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
     "t:private test rtnc seeking unpaid windows 11 testers",
     "t:project lode extending proof of work at the protocol level kawpow",
+    "t:psyrob psy official thread cpu mined block dag testnet only",
     "t:q512 ninja launch post quantum cpu coin encrypted cargo no premine",
     "t:qased network qsd post quantum l1 bonding curve launch 12 dec 2026",
     "t:qcr quantacore post quantum ml dsa 65 argon2id cpu pow fair launch",
