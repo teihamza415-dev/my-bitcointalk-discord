@@ -314,9 +314,10 @@
     5604794,
     5604810,
     5604836,
-    5604849
+    5604849,
+    5604863
   ],
-  "max_topic_id": 5604849,
+  "max_topic_id": 5604863,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -989,6 +990,10 @@
     "5604849": {
       "title": "[ANN] Marbles (MRBLS) - post-quantum, CPU mining, instant payments [TESTNET]",
       "at": "2027-01-01T12:06:44+00:00"
+    },
+    "5604863": {
+      "title": "[ANN] UniVersalCoin (UVC) | SHA-256d merged-mined with Bitcoin | No ICO",
+      "at": "2027-01-01T15:21:43+00:00"
     }
   },
   "notified_keys": [
@@ -1103,6 +1108,7 @@
     "c:trapcoin|trap",
     "c:ulvantis|ulv",
     "c:umiqo|umiq",
+    "c:universalcoin|uvc",
     "c:v4|btcn2",
     "c:vaqyron|vqrn",
     "c:veinium|vnm",
@@ -1270,6 +1276,7 @@
     "t:ulv ulvantis kawpow gpu coin no premine no dev fee 90s blocks",
     "t:umbra project hide in plain sight vpn post q encryption zk proofs",
     "t:umiqo umiq apos zero fee transfers ed25519 ml dsa 65",
+    "t:universalcoin uvc sha 256d merged mined with bitcoin no ico",
     "t:vaqyron vqrn layer 1 pow blockchain yespower zero premine pure fair launch",
     "t:veinium vnm merged mined multi algo pow fair launch 2 jan 2027",
     "t:veylon blockchain vey post quantum pow ml dsa 65 0 premine",
