@@ -317,9 +317,10 @@
     5604849,
     5604863,
     5604866,
-    5604877
+    5604877,
+    5604883
   ],
-  "max_topic_id": 5604877,
+  "max_topic_id": 5604883,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -1004,6 +1005,10 @@
     "5604877": {
       "title": "# Numen Network: Building the Future of Decentralized Development Together",
       "at": "2027-01-01T18:07:20+00:00"
+    },
+    "5604883": {
+      "title": "[ANN] Murimaru ($MRMR) | Post-quantum private network, no exit nodes, Proof of B",
+      "at": "2027-01-01T18:52:20+00:00"
     }
   },
   "notified_keys": [
@@ -1071,6 +1076,7 @@
     "c:mine|vkh",
     "c:money|imn",
     "c:mordelis|mdl",
+    "c:murimaru|mrmr",
     "c:native2|btcn2",
     "c:nember|nemb",
     "c:nero|bcn",
@@ -1211,6 +1217,7 @@
     "t:matveycoin mtc cpu only randomx fair launch 0 premine",
     "t:mdl mordelis kawpow gpu coin 150 mdl 2 min no premine",
     "t:munex proof of spatial work",
+    "t:murimaru mrmr post quantum private network no exit nodes proof of b",
     "t:my new coin shamecoin and spescs have a read thru them and connections",
     "t:neb miners now search nasa s tess data",
     "t:nember nemb gpu mining for old cards no premine mainnet live",
