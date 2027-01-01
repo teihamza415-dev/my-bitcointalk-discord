@@ -312,9 +312,10 @@
     5604788,
     5604790,
     5604794,
-    5604810
+    5604810,
+    5604836
   ],
-  "max_topic_id": 5604810,
+  "max_topic_id": 5604836,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -979,6 +980,10 @@
     "5604810": {
       "title": "[ANN] PSYROB (PSY) - Official thread | CPU-mined block-DAG | TESTNET ONLY",
       "at": "2027-01-01T02:35:50+00:00"
+    },
+    "5604836": {
+      "title": "[ANN][TCH] The First 100 Miners — Join the CPU Mining Challenge",
+      "at": "2027-01-01T09:51:16+00:00"
     }
   },
   "notified_keys": [
@@ -1088,6 +1093,7 @@
     "c:tarnelis|trn",
     "c:tecnocoin|tec",
     "c:tenrai|trai",
+    "c:the|tch",
     "c:trapcoin|trap",
     "c:ulvantis|ulv",
     "c:umiqo|umiq",
@@ -1233,6 +1239,7 @@
     "t:swiftmonero open source monero wallet v0 2 13",
     "t:t0 testnet rime quantum resistant pow utxo chain in rust randomx ze",
     "t:tachyon coin tch pow layer 1 no premine mainnet live",
+    "t:tch the first 100 miners join the cpu mining challenge",
     "t:tecnocoin tec cpu mined randomx windows v15 testers wanted",
     "t:tenrai trai hybrid pow pos quantum secure 50 100 bps zk",
     "t:testnet 0 nulrix nlrx gpu pow on tensor cores halo 2 browser wallet",
