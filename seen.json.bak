@@ -319,9 +319,10 @@
     5604866,
     5604877,
     5604883,
-    5604888
+    5604888,
+    5604914
   ],
-  "max_topic_id": 5604888,
+  "max_topic_id": 5604914,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -1014,6 +1015,10 @@
     "5604888": {
       "title": "[PRE-ANN] VirtualCoin (VC) 4.71 | Yespower PoW | 60s Blocks | 2014-2027 | Jan 1",
       "at": "2027-01-01T20:07:20+00:00"
+    },
+    "5604914": {
+      "title": "[ANN][LIVE SALE] ATLAS — Post-Quantum Capsule Ledger | SLH-DSA + ML-DSA",
+      "at": "2027-01-01T23:52:43+00:00"
     }
   },
   "notified_keys": [
@@ -1216,6 +1221,7 @@
     "t:lc2 litecoinii community upgrade scrypt auxpow merge mining",
     "t:linklooot lltc evm compatible randomx pow blockchain cex dex",
     "t:live mine vkh minimalist fintech life market simulator",
+    "t:live sale atlas post quantum capsule ledger slh dsa ml dsa",
     "t:lora chain lrb evm layer 1 for data value global pioneer program",
     "t:ltrm cto litoreum community takeover ghostrider cpu gpu active p",
     "t:marbles mrbls post quantum cpu mining instant payments testnet",
