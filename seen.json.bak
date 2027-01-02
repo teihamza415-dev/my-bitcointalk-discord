@@ -320,9 +320,10 @@
     5604877,
     5604883,
     5604888,
-    5604914
+    5604914,
+    5604938
   ],
-  "max_topic_id": 5604914,
+  "max_topic_id": 5604938,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -1019,6 +1020,10 @@
     "5604914": {
       "title": "[ANN][LIVE SALE] ATLAS — Post-Quantum Capsule Ledger | SLH-DSA + ML-DSA",
       "at": "2027-01-01T23:52:43+00:00"
+    },
+    "5604938": {
+      "title": "[ANN][PoW] Dinero Universal (DUN v3.0) | Post-Quantum ML-DSA-65 | 100% PC Mining",
+      "at": "2027-01-02T05:38:17+00:00"
     }
   },
   "notified_keys": [
@@ -1245,6 +1250,7 @@
     "t:persona blockchain hatch coin hatch",
     "t:plnm plenumcore 240 second kawpow chain gpu mining",
     "t:pow altbase network mainnet launch altb altcs",
+    "t:pow dinero universal dun v3 0 post quantum ml dsa 65 100 pc mining",
     "t:powmachina powm cpu gpu pow no premine mainnet dec 21 2026",
     "t:pqmoney quantum resistant from genesis randomx mining",
     "t:pre ann novarion nvr independent layer 1 cpu mining fair launch",
