@@ -321,9 +321,10 @@
     5604883,
     5604888,
     5604914,
-    5604938
+    5604938,
+    5604961
   ],
-  "max_topic_id": 5604938,
+  "max_topic_id": 5604961,
   "notified": {
     "5601453": {
       "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
@@ -1024,6 +1025,10 @@
     "5604938": {
       "title": "[ANN][PoW] Dinero Universal (DUN v3.0) | Post-Quantum ML-DSA-65 | 100% PC Mining",
       "at": "2027-01-02T05:38:17+00:00"
+    },
+    "5604961": {
+      "title": "[ANN][ORNC] Orion Coin - CPU mineable testnet, testers wanted",
+      "at": "2027-01-02T11:08:35+00:00"
     }
   },
   "notified_keys": [
@@ -1101,6 +1106,7 @@
     "c:novarion|nvr",
     "c:nulrix|nlrx",
     "c:omegaman|omr",
+    "c:orion|ornc",
     "c:orvand|ovd",
     "c:parallax|plx",
     "c:pcoin|pcn",
@@ -1244,6 +1250,7 @@
     "t:nostra post quantum proof of work two signatures on every payment scrypt mainnet live",
     "t:numen network 538 million numn burn a new era begins",
     "t:numen network building the future of decentralized development together",
+    "t:ornc orion coin cpu mineable testnet testers wanted",
     "t:ovd pow orvand kawpow gpu pow 2 year halving no premine",
     "t:parallax plx scrypt pow cryptocurrency download wallet and miner",
     "t:pcoin pcn an independent layer 1 blockchain randomx quantum resistant",
